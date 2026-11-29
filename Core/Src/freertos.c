@@ -25,12 +25,18 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include "dr_arm_task.h"
+#include "telemetry_task.h"
+#include "self_ctrl_app_config.h"
 
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
 /* USER CODE BEGIN PTD */
-
+/* CubeMX's static CMSIS-RTOS V2 task template names this object type
+ * osStaticThreadDef_t, while the bundled CMSIS V2 wrapper exposes the native
+ * FreeRTOS StaticTask_t.  Keep the generated section regeneration-safe. */
+typedef StaticTask_t osStaticThreadDef_t;
 /* USER CODE END PTD */
 
 /* Private define ------------------------------------------------------------*/
@@ -45,14 +51,38 @@
 
 /* Private variables ---------------------------------------------------------*/
 /* USER CODE BEGIN Variables */
-
+static StaticTask_t telemetryTaskControlBlock;
+#if SELF_CTRL_MODEL_OBSERVER != 0
+static StackType_t telemetryTaskStack[640]; /* 2560 B; model + snapshot + formatter; measure high-water. */
+#else
+static StackType_t telemetryTaskStack[384]; /* 1536 B; formatting buffer is static in BSP. */
+#endif
+static osThreadId_t telemetryTaskHandle;
+static const osThreadAttr_t telemetryTask_attributes = {
+  .name = "TelemetryTask",
+  .cb_mem = &telemetryTaskControlBlock,
+  .cb_size = sizeof(telemetryTaskControlBlock),
+  .stack_mem = telemetryTaskStack,
+  .stack_size = sizeof(telemetryTaskStack),
+  .priority = (osPriority_t) osPriorityBelowNormal,
+};
+static volatile uint32_t s_rtos_fault_code;
 /* USER CODE END Variables */
 /* Definitions for defaultTask */
 osThreadId_t defaultTaskHandle;
+#if SELF_CTRL_GRAVITY_OUTPUT != 0 || SELF_CTRL_STATIC_CALIBRATION != 0
+uint32_t defaultTaskBuffer[384]; /* 1536 B; owned command conversion and runtime. */
+#else
+uint32_t defaultTaskBuffer[256];
+#endif
+osStaticThreadDef_t defaultTaskControlBlock;
 const osThreadAttr_t defaultTask_attributes = {
   .name = "defaultTask",
-  .stack_size = 128 * 4,
-  .priority = (osPriority_t) osPriorityNormal,
+  .cb_mem = &defaultTaskControlBlock,
+  .cb_size = sizeof(defaultTaskControlBlock),
+  .stack_mem = &defaultTaskBuffer[0],
+  .stack_size = sizeof(defaultTaskBuffer),
+  .priority = (osPriority_t) osPriorityAboveNormal,
 };
 
 /* Private function prototypes -----------------------------------------------*/
@@ -71,7 +101,11 @@ void MX_FREERTOS_Init(void); /* (MISRA C 2004 rule 8.1) */
   */
 void MX_FREERTOS_Init(void) {
   /* USER CODE BEGIN Init */
-
+  if ((DrArmTask_Init() == 0u))
+  {
+    Error_Handler();
+  }
+  TelemetryTask_Init();
   /* USER CODE END Init */
 
   /* USER CODE BEGIN RTOS_MUTEX */
@@ -96,6 +130,11 @@ void MX_FREERTOS_Init(void) {
 
   /* USER CODE BEGIN RTOS_THREADS */
   /* add threads, ... */
+  telemetryTaskHandle = osThreadNew(TelemetryTask_Run, NULL, &telemetryTask_attributes);
+  if ((defaultTaskHandle == NULL) || (telemetryTaskHandle == NULL))
+  {
+    Error_Handler();
+  }
   /* USER CODE END RTOS_THREADS */
 
   /* USER CODE BEGIN RTOS_EVENTS */
@@ -114,16 +153,28 @@ void MX_FREERTOS_Init(void) {
 void StartDefaultTask(void *argument)
 {
   /* USER CODE BEGIN StartDefaultTask */
-  /* Infinite loop */
-  for(;;)
-  {
-    osDelay(1);
-  }
+  DrArmTask_Run(argument);
   /* USER CODE END StartDefaultTask */
 }
 
 /* Private application code --------------------------------------------------*/
 /* USER CODE BEGIN Application */
+
+void vApplicationStackOverflowHook(TaskHandle_t task, char *task_name)
+{
+  (void)task;
+  (void)task_name;
+  s_rtos_fault_code = 1u;
+  taskDISABLE_INTERRUPTS();
+  for (;;) { }
+}
+
+void vApplicationMallocFailedHook(void)
+{
+  s_rtos_fault_code = 2u;
+  taskDISABLE_INTERRUPTS();
+  for (;;) { }
+}
 
 /* USER CODE END Application */
 

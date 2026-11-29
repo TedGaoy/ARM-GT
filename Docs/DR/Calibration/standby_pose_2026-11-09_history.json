@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "name": "standby",
+  "valid_for_current_assembly": false,
+  "invalidated_reason": "机械臂已重新装配，旧原生角度仅保留作历史记录；等待重新采集",
+  "j6_return_policy": "nearest_equivalent_once",
+  "date": "2026-11-09",
+  "coordinate_frame": "dr_motor_native_absolute_angle",
+  "unit": "deg",
+  "capture_motion_enabled": false,
+  "return_speed_limit_deg_s": 15,
+  "source": {
+    "description": "用户摆放并指定的待机姿态；非机械零位、非 URDF 姿态标定",
+    "port": "COM7",
+    "telemetry": "SC1",
+    "mode": "DISABLED",
+    "method": "per_axis_median",
+    "complete_samples": 31,
+    "first_snapshot_seq": 88151,
+    "last_snapshot_seq": 89651,
+    "first_device_ms": 176300,
+    "last_device_ms": 179300,
+    "max_sample_gap_ms": 100,
+    "online_valid_setup_mask": "0x3F",
+    "max_feedback_age_ms": 2
+  },
+  "joints": [
+    {"can_id": 1, "target_deg": 167.259, "min_deg": 167.257, "max_deg": 167.260},
+    {"can_id": 2, "target_deg": 34.481, "min_deg": 34.480, "max_deg": 34.482},
+    {"can_id": 3, "target_deg": 108.923, "min_deg": 108.922, "max_deg": 108.923},
+    {"can_id": 4, "target_deg": 68.303, "min_deg": 68.301, "max_deg": 68.310},
+    {"can_id": 5, "target_deg": -63.596, "min_deg": -63.601, "max_deg": -63.591},
+    {"can_id": 6, "target_deg": -105.481, "min_deg": -105.483, "max_deg": -105.475}
+  ]
+}

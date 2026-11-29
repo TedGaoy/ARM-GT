@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-15",
+  "firmware_profile": "SC2 standbyQ",
+  "firmware_elf_sha256": "93AF95578C899C9B7D2A219560EE69C0BE9B1D478D3AF4D2E3C94BF8E41C52D9",
+  "source_log": "C:\\Users\\gmy20\\Desktop\\stm32prj\\Self_Ctrl\\Logs\\Serial\\serial_20261115_203554_473_20812.log",
+  "archived_log": "C:\\Users\\gmy20\\Desktop\\stm32prj\\Self_Ctrl\\Docs\\DR\\Calibration\\standbyQ_trial_2026-11-15.log",
+  "archive_sha256": "EF9B84F0BE42E6999147DABF25F812985E5287731EDFE2C8F51D3C15AA0BE9D1",
+  "transitions_observed_at_100ms_telemetry": [
+    {
+      "first_observed_ms": 3,
+      "mode": "STBY_WAIT"
+    },
+    {
+      "first_observed_ms": 3003,
+      "mode": "STBY_J23"
+    },
+    {
+      "first_observed_ms": 7103,
+      "mode": "STBY_J23_WAIT"
+    },
+    {
+      "first_observed_ms": 7503,
+      "mode": "STBY_J1456"
+    },
+    {
+      "first_observed_ms": 16603,
+      "mode": "STBY_HOLD"
+    }
+  ],
+  "last_complete_header_ms": 168603,
+  "position_hold_observed_for_ms": 152000,
+  "j6_config_limit_enabled": true,
+  "j6_config_range_deg": [
+    -179,
+    179
+  ],
+  "j6_runtime_limit_enabled": false,
+  "j6_runtime_range_deg": [
+    -180,
+    180
+  ],
+  "j6_effective_range_deg": [
+    -179,
+    179
+  ],
+  "j6_resolved_target_deg": -108,
+  "no_echo_parameter_replies": 6,
+  "last_hold_actual_mdeg": [
+    167653,
+    159332,
+    103599,
+    73038,
+    61746,
+    -108000
+  ],
+  "target_mdeg": [
+    167653,
+    159332,
+    103599,
+    73038,
+    61746,
+    -108000
+  ],
+  "last_hold_can_counters": {
+    "requests": 4394,
+    "enqueued": 4394,
+    "completed": 4394,
+    "failed": 0,
+    "busy": 0,
+    "error": 0,
+    "pending": 0,
+    "rx_drop": 0,
+    "uart_error": 0
+  },
+  "range_diagnostic": "J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000",
+  "hardware_diagnostic": "CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000",
+  "user_observation": "用户报告已经烧录，现在没什么问题；未提供本版独立视频或振动传感器测量。",
+  "scope": "本次完整上电回位和保持记录通过；不代表多次冷启动、重力补偿或柔顺拖动已验收。"
+}

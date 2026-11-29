@@ -1,0 +1,148 @@
+{
+  "firmware": "SC2 directionQ",
+  "scope": "First full successful video-aligned round only. Historical J2=159.332; not verification of J2=163, model or torque.",
+  "source_log": "C:\\Users\\gmy20\\Desktop\\stm32prj\\Self_Ctrl\\Logs\\Serial\\serial_20261115_203554_473_20812.log",
+  "archived_log": "Docs\\DR\\Calibration\\direction_trial_2026-11-15.log",
+  "archived_log_sha256": "463238de3af2fac0c93698840658b0eee5460127e2eec98e00ee4d78018cc206",
+  "phases": {
+    "HOME": {
+      "first_hold_ms": 16603,
+      "last_hold_ms": 18503,
+      "last_samples": 5,
+      "median_native_deg": [
+        167.653,
+        159.332,
+        103.599,
+        73.039,
+        61.746,
+        -107.999
+      ]
+    },
+    "J1_OUT": {
+      "first_hold_ms": 24803,
+      "last_hold_ms": 26703,
+      "last_samples": 5,
+      "median_native_deg": [
+        177.653,
+        159.332,
+        103.599,
+        73.039,
+        61.746,
+        -108.0
+      ]
+    },
+    "J1_BACK": {
+      "first_hold_ms": 29103,
+      "last_hold_ms": 30903,
+      "last_samples": 5,
+      "median_native_deg": [
+        167.653,
+        159.331,
+        103.599,
+        73.039,
+        61.746,
+        -108.001
+      ]
+    },
+    "J4_OUT": {
+      "first_hold_ms": 33103,
+      "last_hold_ms": 34903,
+      "last_samples": 5,
+      "median_native_deg": [
+        167.653,
+        159.332,
+        103.599,
+        83.039,
+        61.746,
+        -108.001
+      ]
+    },
+    "J4_BACK": {
+      "first_hold_ms": 37303,
+      "last_hold_ms": 39203,
+      "last_samples": 5,
+      "median_native_deg": [
+        167.653,
+        159.332,
+        103.599,
+        73.039,
+        61.746,
+        -108.001
+      ]
+    },
+    "J5_OUT": {
+      "first_hold_ms": 41403,
+      "last_hold_ms": 43303,
+      "last_samples": 5,
+      "median_native_deg": [
+        167.653,
+        159.332,
+        103.599,
+        73.04,
+        71.746,
+        -108.001
+      ]
+    },
+    "J5_BACK": {
+      "first_hold_ms": 45603,
+      "last_hold_ms": 47503,
+      "last_samples": 5,
+      "median_native_deg": [
+        167.653,
+        159.332,
+        103.599,
+        73.04,
+        61.746,
+        -108.0
+      ]
+    },
+    "J6_OUT": {
+      "first_hold_ms": 49703,
+      "last_hold_ms": 51603,
+      "last_samples": 5,
+      "median_native_deg": [
+        167.653,
+        159.332,
+        103.599,
+        73.039,
+        61.746,
+        -98.0
+      ]
+    },
+    "J6_BACK": {
+      "first_hold_ms": 53803,
+      "last_hold_ms": 55703,
+      "last_samples": 5,
+      "median_native_deg": [
+        167.653,
+        159.332,
+        103.599,
+        73.039,
+        61.746,
+        -108.0
+      ]
+    },
+    "DONE": {
+      "first_hold_ms": 55803,
+      "last_hold_ms": 57903,
+      "last_samples": 5,
+      "median_native_deg": [
+        167.653,
+        159.332,
+        103.599,
+        73.039,
+        61.746,
+        -107.999
+      ]
+    }
+  },
+  "position_directions_for_observation": [
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1
+  ],
+  "torque_directions_confirmed": false
+}

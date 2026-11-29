@@ -1,0 +1,155 @@
+{
+  "date": "2026-11-15",
+  "firmware_profile_observed": "SC2 model163",
+  "expected_delivery_elf_sha256": "9A31A09C4C04F6EA3877FC2151E645CFF9C1A3B36741BBF7655DD855B147A58C",
+  "firmware_identity_note": "Profile observed and user reports flashing; physical flash bytes were not read back.",
+  "source_log": "C:\\Users\\gmy20\\Desktop\\stm32prj\\Self_Ctrl\\Logs\\Serial\\serial_20261115_203554_473_20812.log",
+  "archive_log": "Docs\\DR\\Calibration\\model163_trial_2026-11-15.log",
+  "archive_sha256": "02a85b69456fc44ccabf1c6030a9a6072b782c45fd187428b1a1d425f92d8c30",
+  "first_ms": 1508,
+  "last_ms": 119908,
+  "excluded_notes": "Earlier reset/startup fragment excluded; latest run starts at 1508 ms, so earliest boot is not claimed recorded; complete packets only, no live tail.",
+  "transitions": [
+    {
+      "ms": 1508,
+      "state": "STBY_WAIT"
+    },
+    {
+      "ms": 3008,
+      "state": "STBY_J23"
+    },
+    {
+      "ms": 7108,
+      "state": "STBY_J23_WAIT"
+    },
+    {
+      "ms": 7508,
+      "state": "STBY_J1456"
+    },
+    {
+      "ms": 16608,
+      "state": "STBY_HOLD"
+    }
+  ],
+  "abort_lines": [],
+  "control_missed_deadlines_max": 0,
+  "valid_model_samples": 103,
+  "model_compute_us": {
+    "min": 4905,
+    "median": 4984,
+    "max_sample": 5031,
+    "max_recorded": 5031
+  },
+  "compute_time_note": "DWT elapsed including preemption at 100 ms observation cadence; not isolated WCET or a tested 20 ms control rate.",
+  "telemetry_stack_free_min_bytes": 1144,
+  "telemetry_stack_size_bytes": 2560,
+  "control_task_stack_free_measured": false,
+  "model_position_median_rad": [
+    0.002,
+    1.04,
+    -1.061,
+    0.058,
+    -0.093,
+    3.071
+  ],
+  "model_compensation_median_Nm": [
+    0.0,
+    0.136,
+    -0.529,
+    0.006,
+    0.091,
+    0.0
+  ],
+  "joint_hold_stats": [
+    {
+      "can_id": 1,
+      "samples": 828,
+      "angle_median_deg": 167.653,
+      "angle_min_deg": 167.652,
+      "angle_max_deg": 167.654,
+      "max_abs_speed_rpm": 0.11,
+      "native_feedback_torque_median_Nm": -0.24,
+      "native_feedback_torque_range_Nm": [
+        -0.59,
+        0.36
+      ],
+      "max_feedback_age_ms": 2
+    },
+    {
+      "can_id": 2,
+      "samples": 828,
+      "angle_median_deg": 163.0,
+      "angle_min_deg": 162.998,
+      "angle_max_deg": 163.002,
+      "max_abs_speed_rpm": 0.34,
+      "native_feedback_torque_median_Nm": 0.16,
+      "native_feedback_torque_range_Nm": [
+        -0.03,
+        0.42
+      ],
+      "max_feedback_age_ms": 2
+    },
+    {
+      "can_id": 3,
+      "samples": 828,
+      "angle_median_deg": 103.599,
+      "angle_min_deg": 103.598,
+      "angle_max_deg": 103.6,
+      "max_abs_speed_rpm": 0.14,
+      "native_feedback_torque_median_Nm": -0.36,
+      "native_feedback_torque_range_Nm": [
+        -0.59,
+        -0.09
+      ],
+      "max_feedback_age_ms": 2
+    },
+    {
+      "can_id": 4,
+      "samples": 828,
+      "angle_median_deg": 73.038,
+      "angle_min_deg": 73.036,
+      "angle_max_deg": 73.04,
+      "max_abs_speed_rpm": 0.03,
+      "native_feedback_torque_median_Nm": 0.06,
+      "native_feedback_torque_range_Nm": [
+        -0.03,
+        0.18
+      ],
+      "max_feedback_age_ms": 2
+    },
+    {
+      "can_id": 5,
+      "samples": 828,
+      "angle_median_deg": 61.746,
+      "angle_min_deg": 61.744,
+      "angle_max_deg": 61.75,
+      "max_abs_speed_rpm": 0.01,
+      "native_feedback_torque_median_Nm": 0.36,
+      "native_feedback_torque_range_Nm": [
+        0.25,
+        0.46
+      ],
+      "max_feedback_age_ms": 2
+    },
+    {
+      "can_id": 6,
+      "samples": 828,
+      "angle_median_deg": -108.0,
+      "angle_min_deg": -108.01,
+      "angle_max_deg": -107.99,
+      "max_abs_speed_rpm": 0.09,
+      "native_feedback_torque_median_Nm": -0.06,
+      "native_feedback_torque_range_Nm": [
+        -0.49,
+        0.32
+      ],
+      "max_feedback_age_ms": 2
+    }
+  ],
+  "last_can": "CAN req=4412 q=4412 ok=4412 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0",
+  "last_can_hw": "CAN_HW arb=0 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000",
+  "last_j6_range": "J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000",
+  "torque_output_enabled": false,
+  "torque_calibration_confirmed": false,
+  "gravity_compensation_or_drag_validated": false
+}

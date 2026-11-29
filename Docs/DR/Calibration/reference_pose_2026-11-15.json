@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "kind": "reference",
+  "unit": "deg",
+  "coordinate_frame": "dr_motor_native_absolute_angle",
+  "capture_motion_enabled": false,
+  "approved_for_motion": false,
+  "model_alignment_confirmed": false,
+  "urdf_sha256": "268ed139710d97e143ad0259e243c3438491ede043d763f693cc5710e19cc286",
+  "complete_samples": 20,
+  "first_device_ms": 28604,
+  "last_device_ms": 30504,
+  "max_sample_gap_ms": 100,
+  "j6_return_policy": "nearest_equivalent_once",
+  "joints": [
+    {
+      "can_id": 1,
+      "native_angle_deg": 167.525,
+      "min_deg": 167.524,
+      "max_deg": 167.526,
+      "spread_deg": 0.002,
+      "max_abs_speed_rpm": 0.08,
+      "max_feedback_age_ms": 0
+    },
+    {
+      "can_id": 2,
+      "native_angle_deg": 103.433,
+      "min_deg": 103.431,
+      "max_deg": 103.434,
+      "spread_deg": 0.003,
+      "max_abs_speed_rpm": 0.37,
+      "max_feedback_age_ms": 0
+    },
+    {
+      "can_id": 3,
+      "native_angle_deg": 164.366,
+      "min_deg": 164.365,
+      "max_deg": 164.367,
+      "spread_deg": 0.002,
+      "max_abs_speed_rpm": 0.17,
+      "max_feedback_age_ms": 1
+    },
+    {
+      "can_id": 4,
+      "native_angle_deg": 76.384,
+      "min_deg": 76.383,
+      "max_deg": 76.386,
+      "spread_deg": 0.003,
+      "max_abs_speed_rpm": 0.03,
+      "max_feedback_age_ms": 1
+    },
+    {
+      "can_id": 5,
+      "native_angle_deg": 67.05,
+      "min_deg": 67.05,
+      "max_deg": 67.05,
+      "spread_deg": 0.0,
+      "max_abs_speed_rpm": 0.0,
+      "max_feedback_age_ms": 0
+    },
+    {
+      "can_id": 6,
+      "native_angle_deg": 67.97,
+      "min_deg": 67.966,
+      "max_deg": 67.973,
+      "spread_deg": 0.007,
+      "max_abs_speed_rpm": 0.03,
+      "max_feedback_age_ms": 0
+    }
+  ],
+  "capture_date": "2026-11-15",
+  "calibration_status": "reference_captured_j2_j3_pose_and_j4_j6_live_direction_confirmed_precision_and_torque_calibration_pending",
+  "reference_pose_confirmed_by_user": true,
+  "reference_model_angles_rad": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "reference_image": "Docs/Models/zongzhuang_2_zero_pose.png",
+  "firmware_profile_observed": "SC2 capture / DISABLED",
+  "source_log": "Docs/DR/Calibration/reference_feedback_2026-11-15.log",
+  "source_log_sha256": "3973bb7cc026d556ba1b3307ebe2b79a2188a6cd87cc6400d1f0b99565ff1457",
+  "first_snapshot_seq": 14301,
+  "last_snapshot_seq": 15251,
+  "excluded_prefix_note": "Leading truncated or mixed lines excluded; only complete six-joint snapshots used",
+  "position_directions": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "position_direction_evidence": {
+    "method": "user_selected_standby_pose_hypothesis_A_2026-11-15",
+    "joint_ids": [
+      2,
+      3
+    ],
+    "native_reference_deg": [
+      103.433,
+      164.366
+    ],
+    "native_standby_deg": [
+      159.332,
+      103.599
+    ],
+    "urdf_standby_delta_deg": [
+      55.899,
+      -60.767
+    ],
+    "scope": "J2/J3 gross pose direction correspondence only; not precision zero calibration, torque direction calibration or motion authorization",
+    "comparison": "C:/Users/gmy20/.codex/visualizations/2026/11/09/01a1c0cc-15d1-7b71-933f-9d7e67ba8539/arm-standby-choice.html"
+  },
+  "torque_directions": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "base_up_axis_confirmed_by_user": "+Z",
+  "base_gravity_m_s2": [
+    0.0,
+    0.0,
+    -9.81
+  ],
+  "gravity_direction_source": "user_confirmed_base_positive_z_up_2026-11-15",
+  "gravity_magnitude_source": "nominal_9.81_m_s2_not_measured",
+  "notes": "Reference offsets only. Not the standby target; motor zero and configuration are unchanged.",
+  "position_mapping_status": "j4_j6_direction_corrected_by_user_live_comparison_2026-11-16_other_evidence_retained_not_precision_calibrated",
+  "position_direction_correction_2026_11_16": {
+    "source": "user_live_real_arm_vs_viewer_observation",
+    "joint_ids": [4, 6],
+    "previous_directions": [-1.0, -1.0],
+    "corrected_directions": [1.0, 1.0],
+    "reason": "User confirmed both displayed movements were opposite to actual motion; supersedes earlier video interpretation for J4/J6.",
+    "scope": "Shared position/velocity mapping and conjugate native torque transform. Reference offsets unchanged; no empirical torque gain or zero calibration."
+  },
+  "position_direction_evidence_remaining_axes": {
+    "method": "native_positive_probe_video_compared_with_zongzhuang_2_axes",
+    "video": "C:/Users/gmy20/Documents/Tencent Files/2030499143/nt_qq/nt_data/Video/2026-11/Ori/4989bc4c1568cf09c1a7feb51f6cef6d.mp4",
+    "video_sha256": "5ae925e2b797b9e523852d6a8a10731da8a74fce1725e62112841db816d8dc61",
+    "frames_seconds": {
+      "J1": [
+        18,
+        25.53,
+        30.03
+      ],
+      "J4": [
+        29.53,
+        32.83,
+        38.52
+      ],
+      "J5": [
+        38.52,
+        40.82,
+        46.82
+      ],
+      "J6": [
+        46.82,
+        50.52,
+        56.02
+      ]
+    },
+    "observations": {
+      "J1": "native +10 rotates upper structure in model +Z positive sense",
+      "J4": "native +10 roll is opposite model positive forearm roll",
+      "J5": "native +10 raises distal shaft, matching model positive wrist pitch",
+      "J6": "native +10 handle roll is opposite model positive terminal roll"
+    },
+    "scope": "Historical video interpretation. J4/J6 signs and observations superseded by position_direction_correction_2026_11_16. Not a torque sign/gain calibration or precision zero measurement."
+  },
+  "torque_command_transform_trial": {
+    "basis": "native protocol commands and feedback are output-axis deg/rpm/Nm; conjugate sign follows dq_model=direction*dq_native and tau_native=direction*tau_model",
+    "position_sign_source": "video and user-confirmed position directions in this record",
+    "gain_correction": "none; no additional gear ratio or fitted gain",
+    "empirically_calibrated": false,
+    "protocol_source": "https://github.com/DrRobotTech/drempower-wiki/blob/master/4-%E5%BA%93%E5%87%BD%E6%95%B0/python/DrEmpower_can.py",
+    "input_mode_source": "https://github.com/DrRobotTech/drempower-wiki/blob/master/4-%E5%BA%93%E5%87%BD%E6%95%B0/python/interface_enums.py"
+  }
+}

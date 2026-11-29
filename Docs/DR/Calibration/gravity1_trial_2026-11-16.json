@@ -1,0 +1,11 @@
+{
+  "source": "C:\\Users\\gmy20\\.codex\\attachments\\c98c7944-7517-4ae9-bf0c-fb748eb08e8d\\Pasted text.txt",
+  "sha256": "4d3f1cc8754374171853f21af47c5235a5a5bd72da1f319d4f4afe8ad7202463",
+  "description": "User-provided gravity1 real-arm log. Truncated leading prefix preserved. Offline replay, not synthetic data.",
+  "device_ms": [
+    29651,
+    44651
+  ],
+  "complete_pose_packets": 101,
+  "gc_packets": 25
+}

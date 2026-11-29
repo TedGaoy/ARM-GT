@@ -1,0 +1,2020 @@
+SC2 standbyQ seq=1 ms=3 mode=STBY_WAIT on=2D valid=2D set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=0 phase=0 noecho=0 key=0 tries=0 err=0 values_ok=1 cfg=0/0/0 run=0/0/0 use=0/0/0 target_mdeg=-108000
+CAN_HW arb=0 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=51 ms=103 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=0 mNm=-100 age=1
+J2 id=2 on=1 v=1 mdeg=104820 mrpm=-110 mNm=0 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=20 mNm=30 age=0
+J4 id=4 on=1 v=1 mdeg=68268 mrpm=0 mNm=-260 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=0 mNm=-330 age=1
+J6 id=6 on=1 v=1 mdeg=74347 mrpm=0 mNm=-110 age=1
+SC2 standbyQ seq=101 ms=203 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=0 mNm=0 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=-20 mNm=0 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=20 mNm=-40 age=0
+J4 id=4 on=1 v=1 mdeg=68271 mrpm=0 mNm=-210 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=0 mNm=-140 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=-40 mNm=-70 age=1
+SC2 standbyQ seq=151 ms=303 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-20 mNm=-10 age=1
+J2 id=2 on=1 v=1 mdeg=104818 mrpm=-170 mNm=50 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=-80 mNm=-10 age=0
+J4 id=4 on=1 v=1 mdeg=68271 mrpm=0 mNm=-260 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=10 mNm=-450 age=1
+J6 id=6 on=1 v=1 mdeg=74348 mrpm=-10 mNm=-170 age=1
+SC2 standbyQ seq=201 ms=403 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-80 mNm=-60 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=110 mNm=-30 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=-20 mNm=130 age=0
+J4 id=4 on=1 v=1 mdeg=68269 mrpm=0 mNm=-210 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=0 mNm=-340 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=0 mNm=-220 age=1
+SC2 standbyQ seq=251 ms=503 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=-20 mNm=-30 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=50 mNm=0 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=20 mNm=30 age=0
+J4 id=4 on=1 v=1 mdeg=68269 mrpm=0 mNm=-240 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=0 mNm=-500 age=1
+J6 id=6 on=1 v=1 mdeg=74347 mrpm=0 mNm=-210 age=1
+SC2 standbyQ seq=301 ms=603 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=80 mNm=-30 age=1
+J2 id=2 on=1 v=1 mdeg=104820 mrpm=170 mNm=-20 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=-80 mNm=-60 age=0
+J4 id=4 on=1 v=1 mdeg=68269 mrpm=0 mNm=-500 age=0
+J5 id=5 on=1 v=1 mdeg=60790 mrpm=0 mNm=-480 age=1
+J6 id=6 on=1 v=1 mdeg=74348 mrpm=-10 mNm=-320 age=1
+SC2 standbyQ seq=351 ms=703 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=-50 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=50 mNm=10 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=50 mNm=30 age=0
+J4 id=4 on=1 v=1 mdeg=68270 mrpm=0 mNm=-350 age=0
+J5 id=5 on=1 v=1 mdeg=60790 mrpm=0 mNm=-460 age=1
+J6 id=6 on=1 v=1 mdeg=74347 mrpm=0 mNm=-130 age=1
+SC2 standbyQ seq=401 ms=803 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-80 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=20 mNm=70 age=1
+J3 id=3 on=1 v=1 mdeg=160779 mrpm=50 mNm=10 age=0
+J4 id=4 on=1 v=1 mdeg=68270 mrpm=0 mNm=-260 age=0
+J5 id=5 on=1 v=1 mdeg=60790 mrpm=0 mNm=-500 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=-20 mNm=-180 age=1
+SC2 standbyQ seq=451 ms=903 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-20 mNm=-50 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=-110 mNm=0 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=0 mNm=-40 age=0
+J4 id=4 on=1 v=1 mdeg=68272 mrpm=0 mNm=-260 age=0
+J5 id=5 on=1 v=1 mdeg=60790 mrpm=0 mNm=-420 age=1
+J6 id=6 on=1 v=1 mdeg=74347 mrpm=0 mNm=-180 age=1
+SC2 standbyQ seq=501 ms=1003 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=0 phase=0 noecho=0 key=0 tries=0 err=0 values_ok=1 cfg=0/0/0 run=0/0/0 use=0/0/0 target_mdeg=-108000
+CAN_HW arb=0 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=551 ms=1103 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=50 mNm=-40 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=80 mNm=40 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=-140 mNm=-40 age=0
+J4 id=4 on=1 v=1 mdeg=68269 mrpm=0 mNm=-260 age=0
+J5 id=5 on=1 v=1 mdeg=60790 mrpm=0 mNm=-510 age=1
+J6 id=6 on=1 v=1 mdeg=74348 mrpm=0 mNm=-130 age=1
+SC2 standbyQ seq=601 ms=1203 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=80 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=0 mNm=10 age=1
+J3 id=3 on=1 v=1 mdeg=160779 mrpm=140 mNm=-40 age=0
+J4 id=4 on=1 v=1 mdeg=68271 mrpm=0 mNm=-290 age=0
+J5 id=5 on=1 v=1 mdeg=60790 mrpm=0 mNm=-520 age=1
+J6 id=6 on=1 v=1 mdeg=74347 mrpm=0 mNm=-210 age=1
+SC2 standbyQ seq=651 ms=1303 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=-20 mNm=-100 age=1
+J2 id=2 on=1 v=1 mdeg=104820 mrpm=-50 mNm=-30 age=1
+J3 id=3 on=1 v=1 mdeg=160777 mrpm=-50 mNm=-30 age=0
+J4 id=4 on=1 v=1 mdeg=68271 mrpm=0 mNm=-220 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=0 mNm=-420 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=0 mNm=-130 age=1
+SC2 standbyQ seq=701 ms=1403 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=20 mNm=40 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=50 mNm=10 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=-110 mNm=-100 age=0
+J4 id=4 on=1 v=1 mdeg=68272 mrpm=-10 mNm=-290 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=0 mNm=-330 age=1
+J6 id=6 on=1 v=1 mdeg=74347 mrpm=0 mNm=-130 age=1
+SC2 standbyQ seq=751 ms=1503 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-170 mNm=-120 age=1
+J2 id=2 on=1 v=1 mdeg=104820 mrpm=-80 mNm=-10 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=0 mNm=20 age=0
+J4 id=4 on=1 v=1 mdeg=68270 mrpm=0 mNm=-210 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=0 mNm=-330 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=0 mNm=-100 age=1
+SC2 standbyQ seq=801 ms=1603 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168094 mrpm=20 mNm=-40 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=-80 mNm=-30 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=140 mNm=-50 age=0
+J4 id=4 on=1 v=1 mdeg=68269 mrpm=0 mNm=-260 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=0 mNm=-350 age=1
+J6 id=6 on=1 v=1 mdeg=74345 mrpm=0 mNm=-300 age=1
+SC2 standbyQ seq=851 ms=1703 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-80 mNm=-40 age=1
+J2 id=2 on=1 v=1 mdeg=104818 mrpm=0 mNm=30 age=1
+J3 id=3 on=1 v=1 mdeg=160779 mrpm=110 mNm=-70 age=0
+J4 id=4 on=1 v=1 mdeg=68269 mrpm=0 mNm=-310 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=0 mNm=-250 age=1
+J6 id=6 on=1 v=1 mdeg=74349 mrpm=-10 mNm=-90 age=1
+SC2 standbyQ seq=901 ms=1803 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=0 mNm=-50 age=1
+J2 id=2 on=1 v=1 mdeg=104820 mrpm=80 mNm=-30 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=-80 mNm=20 age=0
+J4 id=4 on=1 v=1 mdeg=68270 mrpm=0 mNm=-620 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=0 mNm=-80 age=1
+J6 id=6 on=1 v=1 mdeg=74347 mrpm=0 mNm=-450 age=1
+SC2 standbyQ seq=951 ms=1903 mode=STBY_WAIT on=3F valid=3F set=00 bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=0 q=0 ok=0 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-50 mNm=0 age=1
+J2 id=2 on=1 v=1 mdeg=104818 mrpm=-80 mNm=90 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=0 mNm=40 age=0
+J4 id=4 on=1 v=1 mdeg=68269 mrpm=0 mNm=-280 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=0 mNm=-440 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=1001 ms=2003 mode=STBY_WAIT on=3F valid=3F set=3F bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=1 q=1 ok=0 fail=0 busy=0 err=0 pend=1 drop=0 uart_err=0
+J6_RANGE state=0 phase=1 noecho=0 key=0 tries=0 err=0 values_ok=1 cfg=0/0/0 run=0/0/0 use=0/0/0 target_mdeg=-108000
+CAN_HW arb=0 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=1051 ms=2103 mode=STBY_WAIT on=1F valid=3F set=3F bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=8 q=8 ok=8 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=-80 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=20 mNm=-30 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=-50 mNm=-20 age=0
+J4 id=4 on=1 v=1 mdeg=68268 mrpm=0 mNm=-230 age=0
+J5 id=5 on=1 v=1 mdeg=60790 mrpm=0 mNm=-480 age=1
+J6 id=6 on=0 v=1 mdeg=74347 mrpm=0 mNm=-80 age=101
+SC2 standbyQ seq=1101 ms=2203 mode=STBY_WAIT on=3F valid=3F set=3F bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=8 q=8 ok=8 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=0 mNm=-10 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=-20 mNm=-10 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=-20 mNm=0 age=0
+J4 id=4 on=1 v=1 mdeg=68268 mrpm=0 mNm=-80 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=0 mNm=-330 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=10 mNm=-140 age=0
+SC2 standbyQ seq=1151 ms=2303 mode=STBY_WAIT on=3F valid=3F set=3F bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=8 q=8 ok=8 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=80 mNm=-60 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=0 mNm=-20 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=-20 mNm=0 age=0
+J4 id=4 on=1 v=1 mdeg=68270 mrpm=0 mNm=-260 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=0 mNm=-450 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=0 mNm=-10 age=0
+SC2 standbyQ seq=1201 ms=2403 mode=STBY_WAIT on=3F valid=3F set=3F bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=8 q=8 ok=8 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=-20 mNm=-60 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=-50 mNm=10 age=1
+J3 id=3 on=1 v=1 mdeg=160777 mrpm=-110 mNm=70 age=0
+J4 id=4 on=1 v=1 mdeg=68268 mrpm=0 mNm=-200 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=0 mNm=-350 age=1
+J6 id=6 on=1 v=1 mdeg=74347 mrpm=0 mNm=-110 age=0
+SC2 standbyQ seq=1251 ms=2503 mode=STBY_WAIT on=3F valid=3F set=3F bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=8 q=8 ok=8 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=0 mNm=-30 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=-20 mNm=20 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=20 mNm=-60 age=0
+J4 id=4 on=1 v=1 mdeg=68270 mrpm=0 mNm=-290 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=0 mNm=-400 age=1
+J6 id=6 on=1 v=1 mdeg=74348 mrpm=0 mNm=-130 age=0
+SC2 standbyQ seq=1301 ms=2603 mode=STBY_WAIT on=3F valid=3F set=3F bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=8 q=8 ok=8 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=-20 mNm=0 age=1
+J2 id=2 on=1 v=1 mdeg=104818 mrpm=-110 mNm=40 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=-20 mNm=-20 age=0
+J4 id=4 on=1 v=1 mdeg=68271 mrpm=0 mNm=-270 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=0 mNm=-300 age=1
+J6 id=6 on=1 v=1 mdeg=74347 mrpm=0 mNm=-130 age=0
+SC2 standbyQ seq=1351 ms=2703 mode=STBY_WAIT on=3F valid=3F set=3F bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=8 q=8 ok=8 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=-50 mNm=-40 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=-20 mNm=-30 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=0 mNm=220 age=0
+J4 id=4 on=1 v=1 mdeg=68271 mrpm=0 mNm=-260 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=0 mNm=-750 age=1
+J6 id=6 on=1 v=1 mdeg=74347 mrpm=0 mNm=-310 age=0
+SC2 standbyQ seq=1401 ms=2803 mode=STBY_WAIT on=3F valid=3F set=3F bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=8 q=8 ok=8 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=-20 mNm=-10 age=1
+J2 id=2 on=1 v=1 mdeg=104820 mrpm=110 mNm=10 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=20 mNm=-110 age=0
+J4 id=4 on=1 v=1 mdeg=68271 mrpm=0 mNm=-400 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=0 mNm=-580 age=1
+J6 id=6 on=1 v=1 mdeg=74347 mrpm=10 mNm=-60 age=0
+SC2 standbyQ seq=1451 ms=2903 mode=STBY_WAIT on=3F valid=3F set=3F bad=00 hold=00 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=8 q=8 ok=8 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=-20 mNm=-10 age=1
+J2 id=2 on=1 v=1 mdeg=104819 mrpm=0 mNm=0 age=1
+J3 id=3 on=1 v=1 mdeg=160778 mrpm=0 mNm=-60 age=0
+J4 id=4 on=1 v=1 mdeg=68270 mrpm=0 mNm=-480 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=0 mNm=-340 age=1
+J6 id=6 on=1 v=1 mdeg=74348 mrpm=0 mNm=-160 age=0
+SC2 standbyQ seq=1501 ms=3003 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=00 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=8 q=8 ok=8 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=0 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=1551 ms=3103 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=28 q=28 ok=28 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=-20 mNm=-90 age=1
+J2 id=2 on=1 v=1 mdeg=104785 mrpm=0 mNm=10 age=1 goal=104891
+J3 id=3 on=1 v=1 mdeg=160813 mrpm=80 mNm=130 age=0 goal=160703
+J4 id=4 on=1 v=1 mdeg=68270 mrpm=0 mNm=-260 age=0
+J5 id=5 on=1 v=1 mdeg=60794 mrpm=0 mNm=-510 age=1
+J6 id=6 on=1 v=1 mdeg=74348 mrpm=10 mNm=-80 age=0
+SC2 standbyQ seq=1601 ms=3203 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=48 q=48 ok=48 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=50 mNm=0 age=1
+J2 id=2 on=1 v=1 mdeg=104784 mrpm=110 mNm=-40 age=1 goal=105105
+J3 id=3 on=1 v=1 mdeg=160825 mrpm=20 mNm=-60 age=0 goal=160478
+J4 id=4 on=1 v=1 mdeg=68270 mrpm=0 mNm=-320 age=0
+J5 id=5 on=1 v=1 mdeg=60794 mrpm=0 mNm=-380 age=1
+J6 id=6 on=1 v=1 mdeg=74348 mrpm=0 mNm=-100 age=0
+SC2 standbyQ seq=1651 ms=3303 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=68 q=68 ok=68 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-80 mNm=-120 age=1
+J2 id=2 on=1 v=1 mdeg=104871 mrpm=20 mNm=10 age=1 goal=105463
+J3 id=3 on=1 v=1 mdeg=160728 mrpm=110 mNm=-70 age=0 goal=160103
+J4 id=4 on=1 v=1 mdeg=68264 mrpm=-300 mNm=-360 age=0
+J5 id=5 on=1 v=1 mdeg=60771 mrpm=-200 mNm=-350 age=1
+J6 id=6 on=1 v=1 mdeg=74343 mrpm=-190 mNm=-100 age=0
+SC2 standbyQ seq=1701 ms=3403 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=88 q=88 ok=88 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-50 mNm=-40 age=1
+J2 id=2 on=1 v=1 mdeg=105070 mrpm=570 mNm=390 age=1 goal=105963
+J3 id=3 on=1 v=1 mdeg=160502 mrpm=-620 mNm=-220 age=0 goal=159578
+J4 id=4 on=1 v=1 mdeg=68252 mrpm=220 mNm=-240 age=0
+J5 id=5 on=1 v=1 mdeg=60704 mrpm=-130 mNm=40 age=1
+J6 id=6 on=1 v=1 mdeg=74337 mrpm=280 mNm=-150 age=0
+SC2 standbyQ seq=1751 ms=3503 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=108 q=108 ok=108 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=-20 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=105422 mrpm=740 mNm=470 age=1 goal=106607
+J3 id=3 on=1 v=1 mdeg=160128 mrpm=-540 mNm=-180 age=0 goal=158903
+J4 id=4 on=1 v=1 mdeg=68257 mrpm=-380 mNm=40 age=0
+J5 id=5 on=1 v=1 mdeg=60725 mrpm=40 mNm=120 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=-360 mNm=80 age=0
+SC2 standbyQ seq=1801 ms=3603 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=128 q=128 ok=128 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=20 mNm=-40 age=1
+J2 id=2 on=1 v=1 mdeg=105921 mrpm=540 mNm=430 age=1 goal=107393
+J3 id=3 on=1 v=1 mdeg=159613 mrpm=-1400 mNm=-430 age=0 goal=158078
+J4 id=4 on=1 v=1 mdeg=68249 mrpm=150 mNm=-170 age=0
+J5 id=5 on=1 v=1 mdeg=60691 mrpm=90 mNm=240 age=1
+J6 id=6 on=1 v=1 mdeg=74336 mrpm=40 mNm=-80 age=0
+SC2 standbyQ seq=1851 ms=3703 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=148 q=148 ok=148 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=0 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=106565 mrpm=1680 mNm=420 age=1 goal=108323
+J3 id=3 on=1 v=1 mdeg=158947 mrpm=-1830 mNm=-610 age=0 goal=157103
+J4 id=4 on=1 v=1 mdeg=68262 mrpm=10 mNm=-60 age=0
+J5 id=5 on=1 v=1 mdeg=60757 mrpm=80 mNm=240 age=1
+J6 id=6 on=1 v=1 mdeg=74342 mrpm=0 mNm=-60 age=0
+SC2 standbyQ seq=1901 ms=3803 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=168 q=168 ok=168 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=50 mNm=-50 age=1
+J2 id=2 on=1 v=1 mdeg=107327 mrpm=1170 mNm=260 age=1 goal=109395
+J3 id=3 on=1 v=1 mdeg=158138 mrpm=-710 mNm=-540 age=0 goal=155978
+J4 id=4 on=1 v=1 mdeg=68264 mrpm=0 mNm=-20 age=0
+J5 id=5 on=1 v=1 mdeg=60780 mrpm=0 mNm=290 age=1
+J6 id=6 on=1 v=1 mdeg=74345 mrpm=0 mNm=30 age=0
+SC2 standbyQ seq=1951 ms=3903 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=188 q=188 ok=188 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-50 mNm=0 age=1
+J2 id=2 on=1 v=1 mdeg=108238 mrpm=910 mNm=490 age=1 goal=110611
+J3 id=3 on=1 v=1 mdeg=157177 mrpm=-1140 mNm=-440 age=0 goal=154703
+J4 id=4 on=1 v=1 mdeg=68265 mrpm=460 mNm=10 age=0
+J5 id=5 on=1 v=1 mdeg=60782 mrpm=20 mNm=410 age=1
+J6 id=6 on=1 v=1 mdeg=74344 mrpm=260 mNm=-10 age=0
+SC2 standbyQ seq=2001 ms=4003 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=208 q=208 ok=208 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=1 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=2051 ms=4103 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=228 q=228 ok=228 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=80 mNm=-10 age=1
+J2 id=2 on=1 v=1 mdeg=110518 mrpm=1200 mNm=390 age=1 goal=113471
+J3 id=3 on=1 v=1 mdeg=154777 mrpm=-2080 mNm=-510 age=0 goal=151703
+J4 id=4 on=1 v=1 mdeg=68278 mrpm=-870 mNm=-20 age=0
+J5 id=5 on=1 v=1 mdeg=60790 mrpm=-470 mNm=350 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=-470 mNm=130 age=0
+SC2 standbyQ seq=2101 ms=4203 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=248 q=248 ok=248 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=50 mNm=-90 age=1
+J2 id=2 on=1 v=1 mdeg=111881 mrpm=2140 mNm=360 age=1 goal=115116
+J3 id=3 on=1 v=1 mdeg=153350 mrpm=-220 mNm=-360 age=0 goal=149978
+J4 id=4 on=1 v=1 mdeg=68280 mrpm=-980 mNm=-350 age=0
+J5 id=5 on=1 v=1 mdeg=60786 mrpm=-30 mNm=400 age=1
+J6 id=6 on=1 v=1 mdeg=74360 mrpm=-220 mNm=-90 age=0
+SC2 standbyQ seq=2151 ms=4303 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=268 q=268 ok=268 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-110 mNm=0 age=1
+J2 id=2 on=1 v=1 mdeg=113361 mrpm=2280 mNm=420 age=1 goal=116903
+J3 id=3 on=1 v=1 mdeg=151806 mrpm=-510 mNm=-460 age=0 goal=148103
+J4 id=4 on=1 v=1 mdeg=68270 mrpm=-1240 mNm=-90 age=0
+J5 id=5 on=1 v=1 mdeg=60784 mrpm=-160 mNm=290 age=1
+J6 id=6 on=1 v=1 mdeg=74354 mrpm=-750 mNm=-20 age=0
+SC2 standbyQ seq=2201 ms=4403 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=288 q=288 ok=288 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-20 mNm=-40 age=1
+J2 id=2 on=1 v=1 mdeg=114995 mrpm=2660 mNm=440 age=1 goal=118834
+J3 id=3 on=1 v=1 mdeg=150073 mrpm=-3170 mNm=-410 age=0 goal=146078
+J4 id=4 on=1 v=1 mdeg=68281 mrpm=-750 mNm=-280 age=0
+J5 id=5 on=1 v=1 mdeg=60779 mrpm=-20 mNm=340 age=1
+J6 id=6 on=1 v=1 mdeg=74354 mrpm=-430 mNm=-70 age=0
+SC2 standbyQ seq=2251 ms=4503 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=308 q=308 ok=308 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-80 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=116766 mrpm=2030 mNm=420 age=1 goal=120907
+J3 id=3 on=1 v=1 mdeg=148217 mrpm=-2430 mNm=-430 age=0 goal=143903
+J4 id=4 on=1 v=1 mdeg=68274 mrpm=-550 mNm=-250 age=0
+J5 id=5 on=1 v=1 mdeg=60792 mrpm=-80 mNm=340 age=1
+J6 id=6 on=1 v=1 mdeg=74350 mrpm=-130 mNm=-70 age=0
+SC2 standbyQ seq=2301 ms=4603 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=328 q=328 ok=328 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-20 mNm=-10 age=1
+J2 id=2 on=1 v=1 mdeg=118682 mrpm=2000 mNm=400 age=1 goal=123124
+J3 id=3 on=1 v=1 mdeg=146209 mrpm=-2200 mNm=-470 age=0 goal=141578
+J4 id=4 on=1 v=1 mdeg=68267 mrpm=-500 mNm=-340 age=0
+J5 id=5 on=1 v=1 mdeg=60783 mrpm=-110 mNm=320 age=1
+J6 id=6 on=1 v=1 mdeg=74350 mrpm=-340 mNm=-80 age=0
+SC2 standbyQ seq=2351 ms=4703 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=348 q=348 ok=348 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=0 mNm=50 age=1
+J2 id=2 on=1 v=1 mdeg=120756 mrpm=4740 mNm=550 age=1 goal=125475
+J3 id=3 on=1 v=1 mdeg=144038 mrpm=-3800 mNm=-420 age=0 goal=139112
+J4 id=4 on=1 v=1 mdeg=68268 mrpm=0 mNm=-120 age=0
+J5 id=5 on=1 v=1 mdeg=60788 mrpm=0 mNm=380 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=-30 mNm=-80 age=0
+SC2 standbyQ seq=2401 ms=4803 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=368 q=368 ok=368 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=20 mNm=-70 age=1
+J2 id=2 on=1 v=1 mdeg=122988 mrpm=4230 mNm=470 age=1 goal=127859
+J3 id=3 on=1 v=1 mdeg=141674 mrpm=-4660 mNm=-450 age=0 goal=136612
+J4 id=4 on=1 v=1 mdeg=68272 mrpm=80 mNm=-100 age=0
+J5 id=5 on=1 v=1 mdeg=60786 mrpm=-180 mNm=380 age=1
+J6 id=6 on=1 v=1 mdeg=74348 mrpm=20 mNm=-100 age=0
+SC2 standbyQ seq=2451 ms=4903 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=388 q=388 ok=388 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=20 mNm=-40 age=1
+J2 id=2 on=1 v=1 mdeg=125330 mrpm=4060 mNm=470 age=1 goal=130242
+J3 id=3 on=1 v=1 mdeg=139229 mrpm=-4940 mNm=-490 age=0 goal=134112
+J4 id=4 on=1 v=1 mdeg=68275 mrpm=220 mNm=-150 age=0
+J5 id=5 on=1 v=1 mdeg=60795 mrpm=10 mNm=250 age=1
+J6 id=6 on=1 v=1 mdeg=74350 mrpm=130 mNm=-60 age=0
+SC2 standbyQ seq=2501 ms=5003 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=408 q=408 ok=408 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=1 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=2551 ms=5103 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=428 q=428 ok=428 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=0 mNm=-40 age=1
+J2 id=2 on=1 v=1 mdeg=130064 mrpm=4000 mNm=420 age=1 goal=135009
+J3 id=3 on=1 v=1 mdeg=134260 mrpm=-4830 mNm=-610 age=0 goal=129112
+J4 id=4 on=1 v=1 mdeg=68268 mrpm=560 mNm=-120 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=-60 mNm=400 age=1
+J6 id=6 on=1 v=1 mdeg=74344 mrpm=370 mNm=-30 age=0
+SC2 standbyQ seq=2601 ms=5203 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=448 q=448 ok=448 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=0 mNm=-40 age=1
+J2 id=2 on=1 v=1 mdeg=132445 mrpm=3830 mNm=490 age=1 goal=137393
+J3 id=3 on=1 v=1 mdeg=131766 mrpm=-4940 mNm=-500 age=0 goal=126612
+J4 id=4 on=1 v=1 mdeg=68270 mrpm=310 mNm=-150 age=0
+J5 id=5 on=1 v=1 mdeg=60793 mrpm=-100 mNm=350 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=200 mNm=-140 age=0
+SC2 standbyQ seq=2651 ms=5303 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=468 q=468 ok=468 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=20 mNm=-100 age=1
+J2 id=2 on=1 v=1 mdeg=134832 mrpm=4110 mNm=380 age=1 goal=139775
+J3 id=3 on=1 v=1 mdeg=129263 mrpm=-3740 mNm=-530 age=0 goal=124113
+J4 id=4 on=1 v=1 mdeg=68277 mrpm=460 mNm=-320 age=0
+J5 id=5 on=1 v=1 mdeg=60793 mrpm=70 mNm=600 age=1
+J6 id=6 on=1 v=1 mdeg=74349 mrpm=210 mNm=-10 age=0
+SC2 standbyQ seq=2701 ms=5403 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=488 q=488 ok=488 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-20 mNm=0 age=1
+J2 id=2 on=1 v=1 mdeg=137253 mrpm=4060 mNm=380 age=1 goal=142068
+J3 id=3 on=1 v=1 mdeg=126722 mrpm=-4920 mNm=-560 age=0 goal=121707
+J4 id=4 on=1 v=1 mdeg=68273 mrpm=30 mNm=-80 age=0
+J5 id=5 on=1 v=1 mdeg=60793 mrpm=-200 mNm=410 age=1
+J6 id=6 on=1 v=1 mdeg=74348 mrpm=10 mNm=0 age=0
+SC2 standbyQ seq=2751 ms=5503 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=508 q=508 ok=508 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=50 mNm=0 age=1
+J2 id=2 on=1 v=1 mdeg=139632 mrpm=4320 mNm=390 age=1 goal=144219
+J3 id=3 on=1 v=1 mdeg=124223 mrpm=-4720 mNm=-540 age=0 goal=119451
+J4 id=4 on=1 v=1 mdeg=68272 mrpm=280 mNm=-30 age=0
+J5 id=5 on=1 v=1 mdeg=60790 mrpm=-120 mNm=340 age=1
+J6 id=6 on=1 v=1 mdeg=74350 mrpm=330 mNm=-80 age=0
+SC2 standbyQ seq=2801 ms=5603 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=528 q=528 ok=528 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=0 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=141920 mrpm=3860 mNm=370 age=1 goal=146226
+J3 id=3 on=1 v=1 mdeg=121844 mrpm=-3660 mNm=-480 age=0 goal=117346
+J4 id=4 on=1 v=1 mdeg=68271 mrpm=-10 mNm=-100 age=0
+J5 id=5 on=1 v=1 mdeg=60796 mrpm=230 mNm=320 age=1
+J6 id=6 on=1 v=1 mdeg=74344 mrpm=-60 mNm=-20 age=0
+SC2 standbyQ seq=2851 ms=5703 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=548 q=548 ok=548 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=0 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=144065 mrpm=3540 mNm=420 age=1 goal=148091
+J3 id=3 on=1 v=1 mdeg=119577 mrpm=-4260 mNm=-560 age=0 goal=115390
+J4 id=4 on=1 v=1 mdeg=68265 mrpm=-140 mNm=-130 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=-360 mNm=340 age=1
+J6 id=6 on=1 v=1 mdeg=74345 mrpm=-110 mNm=-30 age=0
+SC2 standbyQ seq=2901 ms=5803 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=568 q=568 ok=568 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-20 mNm=-40 age=1
+J2 id=2 on=1 v=1 mdeg=146078 mrpm=2800 mNm=550 age=1 goal=149813
+J3 id=3 on=1 v=1 mdeg=117468 mrpm=-4090 mNm=-540 age=0 goal=113584
+J4 id=4 on=1 v=1 mdeg=68269 mrpm=190 mNm=-10 age=0
+J5 id=5 on=1 v=1 mdeg=60790 mrpm=0 mNm=400 age=1
+J6 id=6 on=1 v=1 mdeg=74348 mrpm=120 mNm=-40 age=0
+SC2 standbyQ seq=2951 ms=5903 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=588 q=588 ok=588 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=-20 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=147953 mrpm=3080 mNm=440 age=1 goal=151391
+J3 id=3 on=1 v=1 mdeg=115507 mrpm=-3430 mNm=-470 age=0 goal=111928
+J4 id=4 on=1 v=1 mdeg=68270 mrpm=-40 mNm=-80 age=0
+J5 id=5 on=1 v=1 mdeg=60785 mrpm=-20 mNm=370 age=1
+J6 id=6 on=1 v=1 mdeg=74347 mrpm=-40 mNm=-60 age=0
+SC2 standbyQ seq=3001 ms=6003 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=608 q=608 ok=608 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=1 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=3051 ms=6103 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=628 q=628 ok=628 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=-110 mNm=270 age=1
+J2 id=2 on=1 v=1 mdeg=151272 mrpm=3310 mNm=360 age=1 goal=154119
+J3 id=3 on=1 v=1 mdeg=112029 mrpm=-2660 mNm=-540 age=0 goal=109067
+J4 id=4 on=1 v=1 mdeg=68272 mrpm=270 mNm=-10 age=0
+J5 id=5 on=1 v=1 mdeg=60792 mrpm=90 mNm=350 age=1
+J6 id=6 on=1 v=1 mdeg=74343 mrpm=250 mNm=-30 age=0
+SC2 standbyQ seq=3101 ms=6203 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=648 q=648 ok=648 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=0 mNm=-90 age=1
+J2 id=2 on=1 v=1 mdeg=152720 mrpm=1880 mNm=300 age=1 goal=155269
+J3 id=3 on=1 v=1 mdeg=110507 mrpm=-3400 mNm=-490 age=0 goal=107861
+J4 id=4 on=1 v=1 mdeg=68276 mrpm=350 mNm=-210 age=0
+J5 id=5 on=1 v=1 mdeg=60792 mrpm=110 mNm=320 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=180 mNm=-60 age=0
+SC2 standbyQ seq=3151 ms=6303 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=668 q=668 ok=668 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=20 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=154018 mrpm=2110 mNm=340 age=1 goal=156275
+J3 id=3 on=1 v=1 mdeg=109145 mrpm=-1770 mNm=-440 age=0 goal=106805
+J4 id=4 on=1 v=1 mdeg=68273 mrpm=70 mNm=-150 age=0
+J5 id=5 on=1 v=1 mdeg=60786 mrpm=-280 mNm=290 age=1
+J6 id=6 on=1 v=1 mdeg=74347 mrpm=-120 mNm=0 age=0
+SC2 standbyQ seq=3201 ms=6403 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=688 q=688 ok=688 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-20 mNm=-30 age=1
+J2 id=2 on=1 v=1 mdeg=155200 mrpm=510 mNm=30 age=1 goal=157139
+J3 id=3 on=1 v=1 mdeg=107928 mrpm=-2230 mNm=-500 age=0 goal=105900
+J4 id=4 on=1 v=1 mdeg=68259 mrpm=-90 mNm=-140 age=0
+J5 id=5 on=1 v=1 mdeg=60790 mrpm=70 mNm=380 age=1
+J6 id=6 on=1 v=1 mdeg=74340 mrpm=-50 mNm=-80 age=0
+SC2 standbyQ seq=3251 ms=6503 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=708 q=708 ok=708 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=50 mNm=-30 age=1
+J2 id=2 on=1 v=1 mdeg=156201 mrpm=2000 mNm=240 age=1 goal=157859
+J3 id=3 on=1 v=1 mdeg=106856 mrpm=-3490 mNm=-460 age=0 goal=105144
+J4 id=4 on=1 v=1 mdeg=68275 mrpm=50 mNm=-80 age=0
+J5 id=5 on=1 v=1 mdeg=60794 mrpm=-150 mNm=410 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=140 mNm=-60 age=0
+SC2 standbyQ seq=3301 ms=6603 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=728 q=728 ok=728 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-20 mNm=-50 age=1
+J2 id=2 on=1 v=1 mdeg=157075 mrpm=480 mNm=130 age=1 goal=158437
+J3 id=3 on=1 v=1 mdeg=105945 mrpm=-1600 mNm=-400 age=0 goal=104538
+J4 id=4 on=1 v=1 mdeg=68265 mrpm=-280 mNm=-60 age=0
+J5 id=5 on=1 v=1 mdeg=60789 mrpm=-110 mNm=330 age=1
+J6 id=6 on=1 v=1 mdeg=74349 mrpm=-100 mNm=-230 age=0
+SC2 standbyQ seq=3351 ms=6703 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=748 q=748 ok=748 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=20 mNm=0 age=1
+J2 id=2 on=1 v=1 mdeg=157806 mrpm=1200 mNm=140 age=1 goal=158871
+J3 id=3 on=1 v=1 mdeg=105188 mrpm=-450 mNm=-570 age=0 goal=104082
+J4 id=4 on=1 v=1 mdeg=68267 mrpm=110 mNm=-160 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=110 mNm=320 age=1
+J6 id=6 on=1 v=1 mdeg=74348 mrpm=50 mNm=-100 age=0
+SC2 standbyQ seq=3401 ms=6803 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=768 q=768 ok=768 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=0 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=158401 mrpm=1940 mNm=390 age=1 goal=159163
+J3 id=3 on=1 v=1 mdeg=104576 mrpm=-800 mNm=-560 age=0 goal=103777
+J4 id=4 on=1 v=1 mdeg=68269 mrpm=0 mNm=-90 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=-20 mNm=180 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=-30 mNm=-80 age=0
+SC2 standbyQ seq=3451 ms=6903 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=788 q=788 ok=788 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=80 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=158851 mrpm=170 mNm=60 age=1 goal=159311
+J3 id=3 on=1 v=1 mdeg=104099 mrpm=-200 mNm=-430 age=0 goal=103621
+J4 id=4 on=1 v=1 mdeg=68271 mrpm=-20 mNm=-70 age=0
+J5 id=5 on=1 v=1 mdeg=60798 mrpm=-230 mNm=360 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=0 mNm=-150 age=0
+SC2 standbyQ seq=3501 ms=7003 mode=STBY_J23 on=3F valid=3F set=3F bad=00 hold=06 axes=06 cmd=0/0 miss=0 bo=0
+CAN req=802 q=802 ok=802 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=1 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=3551 ms=7103 mode=STBY_J23_WAIT on=3F valid=3F set=3F bad=00 hold=06 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=802 q=802 ok=802 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=0 mNm=-40 age=1
+J2 id=2 on=1 v=1 mdeg=159256 mrpm=0 mNm=270 age=1
+J3 id=3 on=1 v=1 mdeg=103676 mrpm=-110 mNm=-480 age=0
+J4 id=4 on=1 v=1 mdeg=68267 mrpm=-30 mNm=-120 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=0 mNm=320 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=0 mNm=20 age=0
+SC2 standbyQ seq=3601 ms=7203 mode=STBY_J23_WAIT on=3F valid=3F set=3F bad=00 hold=06 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=802 q=802 ok=802 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-50 mNm=0 age=1
+J2 id=2 on=1 v=1 mdeg=159307 mrpm=-20 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103617 mrpm=-20 mNm=-480 age=0
+J4 id=4 on=1 v=1 mdeg=68271 mrpm=-10 mNm=-200 age=0
+J5 id=5 on=1 v=1 mdeg=60792 mrpm=-160 mNm=260 age=1
+J6 id=6 on=1 v=1 mdeg=74348 mrpm=-50 mNm=230 age=0
+SC2 standbyQ seq=3651 ms=7303 mode=STBY_J23_WAIT on=3F valid=3F set=3F bad=00 hold=06 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=802 q=802 ok=802 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=50 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=159324 mrpm=170 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103610 mrpm=140 mNm=-480 age=0
+J4 id=4 on=1 v=1 mdeg=68270 mrpm=0 mNm=-120 age=0
+J5 id=5 on=1 v=1 mdeg=60790 mrpm=0 mNm=370 age=1
+J6 id=6 on=1 v=1 mdeg=74348 mrpm=0 mNm=-40 age=0
+SC2 standbyQ seq=3701 ms=7403 mode=STBY_J23_WAIT on=3F valid=3F set=3F bad=00 hold=06 axes=00 cmd=0/0 miss=0 bo=0
+CAN req=802 q=802 ok=802 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-50 mNm=-20 age=1
+J2 id=2 on=1 v=1 mdeg=159329 mrpm=50 mNm=420 age=1
+J3 id=3 on=1 v=1 mdeg=103603 mrpm=140 mNm=-420 age=0
+J4 id=4 on=1 v=1 mdeg=68270 mrpm=10 mNm=-150 age=0
+J5 id=5 on=1 v=1 mdeg=60790 mrpm=0 mNm=410 age=1
+J6 id=6 on=1 v=1 mdeg=74346 mrpm=0 mNm=-20 age=0
+SC2 standbyQ seq=3751 ms=7503 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=818 q=818 ok=818 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=-20 mNm=0 age=1
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=110 mNm=240 age=1
+J3 id=3 on=1 v=1 mdeg=103601 mrpm=-50 mNm=-460 age=0
+J4 id=4 on=1 v=1 mdeg=68272 mrpm=0 mNm=-210 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=0 mNm=360 age=1
+J6 id=6 on=1 v=1 mdeg=74343 mrpm=0 mNm=-20 age=0
+SC2 standbyQ seq=3801 ms=7603 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=858 q=858 ok=858 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=20 mNm=0 age=1
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=-110 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-50 mNm=-480 age=0
+J4 id=4 on=1 v=1 mdeg=68273 mrpm=0 mNm=-160 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=0 mNm=380 age=1
+J6 id=6 on=1 v=1 mdeg=74228 mrpm=-210 mNm=-110 age=0
+SC2 standbyQ seq=3851 ms=7703 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=898 q=898 ok=898 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168093 mrpm=110 mNm=-50 age=1
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-50 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103598 mrpm=-20 mNm=-310 age=0
+J4 id=4 on=1 v=1 mdeg=68279 mrpm=0 mNm=-130 age=0
+J5 id=5 on=1 v=1 mdeg=60790 mrpm=0 mNm=350 age=1
+J6 id=6 on=1 v=1 mdeg=73955 mrpm=-550 mNm=-90 age=0
+SC2 standbyQ seq=3901 ms=7803 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=938 q=938 ok=938 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-20 mNm=0 age=1
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=220 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-380 age=0
+J4 id=4 on=1 v=1 mdeg=68287 mrpm=70 mNm=-100 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=0 mNm=360 age=1
+J6 id=6 on=1 v=1 mdeg=73533 mrpm=-730 mNm=-110 age=0
+SC2 standbyQ seq=3951 ms=7903 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=978 q=978 ok=978 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168091 mrpm=20 mNm=-10 age=1
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=-80 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-430 age=0
+J4 id=4 on=1 v=1 mdeg=68299 mrpm=50 mNm=-50 age=0
+J5 id=5 on=1 v=1 mdeg=60791 mrpm=0 mNm=180 age=1
+J6 id=6 on=1 v=1 mdeg=72901 mrpm=-1010 mNm=50 age=0
+SC2 standbyQ seq=4001 ms=8003 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1018 q=1018 ok=1018 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=4051 ms=8103 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1058 q=1058 ok=1058 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168087 mrpm=-80 mNm=-10 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=330 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-370 age=0
+J4 id=4 on=1 v=1 mdeg=68350 mrpm=50 mNm=-10 age=0
+J5 id=5 on=1 v=1 mdeg=60796 mrpm=0 mNm=380 age=1
+J6 id=6 on=1 v=1 mdeg=71418 mrpm=-1640 mNm=-40 age=0
+SC2 standbyQ seq=4101 ms=8203 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1098 q=1098 ok=1098 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168076 mrpm=-1140 mNm=-10 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=80 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103598 mrpm=-20 mNm=-340 age=0
+J4 id=4 on=1 v=1 mdeg=68373 mrpm=30 mNm=-10 age=0
+J5 id=5 on=1 v=1 mdeg=60804 mrpm=30 mNm=440 age=1
+J6 id=6 on=1 v=1 mdeg=70386 mrpm=-2120 mNm=-30 age=0
+SC2 standbyQ seq=4151 ms=8303 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1138 q=1138 ok=1138 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168060 mrpm=-820 mNm=110 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-80 mNm=-380 age=0
+J4 id=4 on=1 v=1 mdeg=68402 mrpm=100 mNm=-40 age=0
+J5 id=5 on=1 v=1 mdeg=60812 mrpm=30 mNm=420 age=1
+J6 id=6 on=1 v=1 mdeg=69110 mrpm=-1290 mNm=80 age=0
+SC2 standbyQ seq=4201 ms=8403 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1178 q=1178 ok=1178 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168092 mrpm=-970 mNm=-160 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=80 mNm=310 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-430 age=0
+J4 id=4 on=1 v=1 mdeg=68443 mrpm=40 mNm=-40 age=0
+J5 id=5 on=1 v=1 mdeg=60821 mrpm=0 mNm=400 age=1
+J6 id=6 on=1 v=1 mdeg=67894 mrpm=-2270 mNm=-90 age=0
+SC2 standbyQ seq=4251 ms=8503 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1218 q=1218 ok=1218 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168098 mrpm=600 mNm=-360 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-80 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-510 age=0
+J4 id=4 on=1 v=1 mdeg=68479 mrpm=110 mNm=-260 age=0
+J5 id=5 on=1 v=1 mdeg=60828 mrpm=0 mNm=320 age=1
+J6 id=6 on=1 v=1 mdeg=66403 mrpm=-2730 mNm=-30 age=0
+SC2 standbyQ seq=4301 ms=8603 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1258 q=1258 ok=1258 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168077 mrpm=1140 mNm=-30 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=-50 mNm=100 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-350 age=0
+J4 id=4 on=1 v=1 mdeg=68519 mrpm=200 mNm=-20 age=0
+J5 id=5 on=1 v=1 mdeg=60843 mrpm=0 mNm=410 age=1
+J6 id=6 on=1 v=1 mdeg=64775 mrpm=-2980 mNm=-220 age=0
+SC2 standbyQ seq=4351 ms=8703 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1298 q=1298 ok=1298 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168075 mrpm=570 mNm=-30 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=80 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-50 mNm=-400 age=0
+J4 id=4 on=1 v=1 mdeg=68567 mrpm=-40 mNm=-40 age=0
+J5 id=5 on=1 v=1 mdeg=60842 mrpm=0 mNm=430 age=1
+J6 id=6 on=1 v=1 mdeg=63057 mrpm=-3560 mNm=-70 age=0
+SC2 standbyQ seq=4401 ms=8803 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1338 q=1338 ok=1338 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168066 mrpm=20 mNm=-80 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=210 age=1
+J3 id=3 on=1 v=1 mdeg=103600 mrpm=50 mNm=-410 age=0
+J4 id=4 on=1 v=1 mdeg=68623 mrpm=0 mNm=-50 age=0
+J5 id=5 on=1 v=1 mdeg=60851 mrpm=50 mNm=410 age=1
+J6 id=6 on=1 v=1 mdeg=61041 mrpm=-4680 mNm=0 age=0
+SC2 standbyQ seq=4451 ms=8903 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1378 q=1378 ok=1378 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168063 mrpm=0 mNm=-60 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-400 age=0
+J4 id=4 on=1 v=1 mdeg=68667 mrpm=0 mNm=10 age=0
+J5 id=5 on=1 v=1 mdeg=60867 mrpm=20 mNm=430 age=1
+J6 id=6 on=1 v=1 mdeg=59000 mrpm=-2990 mNm=10 age=0
+SC2 standbyQ seq=4501 ms=9003 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1418 q=1418 ok=1418 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=4551 ms=9103 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1458 q=1458 ok=1458 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168050 mrpm=-170 mNm=-440 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=250 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-450 age=0
+J4 id=4 on=1 v=1 mdeg=68787 mrpm=0 mNm=-40 age=0
+J5 id=5 on=1 v=1 mdeg=60899 mrpm=0 mNm=410 age=1
+J6 id=6 on=1 v=1 mdeg=54340 mrpm=-3500 mNm=30 age=0
+SC2 standbyQ seq=4601 ms=9203 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1498 q=1498 ok=1498 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168047 mrpm=-20 mNm=-110 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=270 age=1
+J3 id=3 on=1 v=1 mdeg=103600 mrpm=50 mNm=-490 age=0
+J4 id=4 on=1 v=1 mdeg=68868 mrpm=100 mNm=0 age=0
+J5 id=5 on=1 v=1 mdeg=60900 mrpm=0 mNm=360 age=1
+J6 id=6 on=1 v=1 mdeg=51979 mrpm=-4910 mNm=-110 age=0
+SC2 standbyQ seq=4651 ms=9303 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1538 q=1538 ok=1538 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168044 mrpm=140 mNm=-20 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=80 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-390 age=0
+J4 id=4 on=1 v=1 mdeg=68922 mrpm=430 mNm=-20 age=0
+J5 id=5 on=1 v=1 mdeg=60917 mrpm=0 mNm=410 age=1
+J6 id=6 on=1 v=1 mdeg=49486 mrpm=-4230 mNm=-150 age=0
+SC2 standbyQ seq=4701 ms=9403 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1578 q=1578 ok=1578 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168038 mrpm=-110 mNm=-20 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-50 mNm=-240 age=0
+J4 id=4 on=1 v=1 mdeg=68964 mrpm=220 mNm=0 age=0
+J5 id=5 on=1 v=1 mdeg=60930 mrpm=0 mNm=320 age=1
+J6 id=6 on=1 v=1 mdeg=46889 mrpm=-2850 mNm=-90 age=0
+SC2 standbyQ seq=4751 ms=9503 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1618 q=1618 ok=1618 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168033 mrpm=110 mNm=-50 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=110 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-460 age=0
+J4 id=4 on=1 v=1 mdeg=69050 mrpm=-140 mNm=-20 age=0
+J5 id=5 on=1 v=1 mdeg=60942 mrpm=40 mNm=340 age=1
+J6 id=6 on=1 v=1 mdeg=44437 mrpm=-5630 mNm=-30 age=0
+SC2 standbyQ seq=4801 ms=9603 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1658 q=1658 ok=1658 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168027 mrpm=-50 mNm=-80 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=50 mNm=260 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-50 mNm=-480 age=0
+J4 id=4 on=1 v=1 mdeg=69131 mrpm=420 mNm=10 age=0
+J5 id=5 on=1 v=1 mdeg=60955 mrpm=60 mNm=430 age=1
+J6 id=6 on=1 v=1 mdeg=41976 mrpm=-5310 mNm=-150 age=0
+SC2 standbyQ seq=4851 ms=9703 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1698 q=1698 ok=1698 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168024 mrpm=0 mNm=30 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-370 age=0
+J4 id=4 on=1 v=1 mdeg=69178 mrpm=460 mNm=10 age=0
+J5 id=5 on=1 v=1 mdeg=60966 mrpm=0 mNm=440 age=1
+J6 id=6 on=1 v=1 mdeg=39436 mrpm=-4100 mNm=40 age=0
+SC2 standbyQ seq=4901 ms=9803 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1738 q=1738 ok=1738 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168015 mrpm=20 mNm=-150 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-430 age=0
+J4 id=4 on=1 v=1 mdeg=69231 mrpm=230 mNm=100 age=0
+J5 id=5 on=1 v=1 mdeg=60982 mrpm=0 mNm=590 age=1
+J6 id=6 on=1 v=1 mdeg=36959 mrpm=-3400 mNm=-30 age=0
+SC2 standbyQ seq=4951 ms=9903 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1778 q=1778 ok=1778 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=168008 mrpm=0 mNm=-220 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=80 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-480 age=0
+J4 id=4 on=1 v=1 mdeg=69299 mrpm=-260 mNm=80 age=0
+J5 id=5 on=1 v=1 mdeg=61008 mrpm=30 mNm=440 age=1
+J6 id=6 on=1 v=1 mdeg=34382 mrpm=-3990 mNm=40 age=0
+SC2 standbyQ seq=5001 ms=10003 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1818 q=1818 ok=1818 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=5051 ms=10103 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1858 q=1858 ok=1858 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167995 mrpm=-170 mNm=-160 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=80 mNm=280 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-80 mNm=-420 age=0
+J4 id=4 on=1 v=1 mdeg=69435 mrpm=380 mNm=110 age=0
+J5 id=5 on=1 v=1 mdeg=61021 mrpm=0 mNm=350 age=1
+J6 id=6 on=1 v=1 mdeg=29478 mrpm=-4300 mNm=-20 age=0
+SC2 standbyQ seq=5101 ms=10203 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1898 q=1898 ok=1898 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167992 mrpm=20 mNm=-130 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-450 age=0
+J4 id=4 on=1 v=1 mdeg=69481 mrpm=230 mNm=80 age=0
+J5 id=5 on=1 v=1 mdeg=61036 mrpm=0 mNm=350 age=1
+J6 id=6 on=1 v=1 mdeg=26942 mrpm=-2520 mNm=-240 age=0
+SC2 standbyQ seq=5151 ms=10303 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1938 q=1938 ok=1938 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167986 mrpm=0 mNm=-180 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=140 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103598 mrpm=-50 mNm=-420 age=0
+J4 id=4 on=1 v=1 mdeg=69569 mrpm=-80 mNm=70 age=0
+J5 id=5 on=1 v=1 mdeg=61054 mrpm=120 mNm=430 age=1
+J6 id=6 on=1 v=1 mdeg=24396 mrpm=-5130 mNm=0 age=0
+SC2 standbyQ seq=5201 ms=10403 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=1978 q=1978 ok=1978 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167979 mrpm=170 mNm=-240 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-340 age=0
+J4 id=4 on=1 v=1 mdeg=69644 mrpm=370 mNm=250 age=0
+J5 id=5 on=1 v=1 mdeg=61061 mrpm=20 mNm=380 age=1
+J6 id=6 on=1 v=1 mdeg=21917 mrpm=-5800 mNm=-150 age=0
+SC2 standbyQ seq=5251 ms=10503 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2018 q=2018 ok=2018 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167973 mrpm=-20 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=20 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-300 age=0
+J4 id=4 on=1 v=1 mdeg=69700 mrpm=360 mNm=200 age=0
+J5 id=5 on=1 v=1 mdeg=61076 mrpm=0 mNm=500 age=1
+J6 id=6 on=1 v=1 mdeg=19554 mrpm=-3660 mNm=-60 age=1
+SC2 standbyQ seq=5301 ms=10603 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2058 q=2058 ok=2058 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167967 mrpm=20 mNm=-240 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=80 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-500 age=0
+J4 id=4 on=1 v=1 mdeg=69757 mrpm=220 mNm=170 age=0
+J5 id=5 on=1 v=1 mdeg=61088 mrpm=0 mNm=430 age=1
+J6 id=6 on=1 v=1 mdeg=16996 mrpm=-3280 mNm=-40 age=1
+SC2 standbyQ seq=5351 ms=10703 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2098 q=2098 ok=2098 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167960 mrpm=-80 mNm=-230 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=80 mNm=220 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-390 age=0
+J4 id=4 on=1 v=1 mdeg=69831 mrpm=-320 mNm=290 age=0
+J5 id=5 on=1 v=1 mdeg=61107 mrpm=0 mNm=410 age=1
+J6 id=6 on=1 v=1 mdeg=14388 mrpm=-4610 mNm=110 age=1
+SC2 standbyQ seq=5401 ms=10803 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2138 q=2138 ok=2138 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167954 mrpm=-80 mNm=-240 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-50 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=80 mNm=-420 age=0
+J4 id=4 on=1 v=1 mdeg=69927 mrpm=330 mNm=150 age=0
+J5 id=5 on=1 v=1 mdeg=61119 mrpm=70 mNm=490 age=1
+J6 id=6 on=1 v=1 mdeg=12060 mrpm=-4980 mNm=-130 age=1
+SC2 standbyQ seq=5451 ms=10903 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2178 q=2178 ok=2178 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167949 mrpm=80 mNm=-290 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-370 age=0
+J4 id=4 on=1 v=1 mdeg=69967 mrpm=500 mNm=170 age=0
+J5 id=5 on=1 v=1 mdeg=61127 mrpm=10 mNm=490 age=1
+J6 id=6 on=1 v=1 mdeg=9531 mrpm=-3550 mNm=-90 age=1
+SC2 standbyQ seq=5501 ms=11003 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2218 q=2218 ok=2218 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=5551 ms=11103 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2258 q=2258 ok=2258 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167936 mrpm=-20 mNm=-260 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-450 age=0
+J4 id=4 on=1 v=1 mdeg=70101 mrpm=-160 mNm=220 age=0
+J5 id=5 on=1 v=1 mdeg=61158 mrpm=80 mNm=680 age=1
+J6 id=6 on=1 v=1 mdeg=4500 mrpm=-5620 mNm=0 age=1
+SC2 standbyQ seq=5601 ms=11203 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2298 q=2298 ok=2298 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167930 mrpm=-140 mNm=-570 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-430 age=0
+J4 id=4 on=1 v=1 mdeg=70174 mrpm=200 mNm=100 age=0
+J5 id=5 on=1 v=1 mdeg=61179 mrpm=80 mNm=330 age=1
+J6 id=6 on=1 v=1 mdeg=2034 mrpm=-4950 mNm=-100 age=1
+SC2 standbyQ seq=5651 ms=11303 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2338 q=2338 ok=2338 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167925 mrpm=20 mNm=-290 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=60 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-500 age=0
+J4 id=4 on=1 v=1 mdeg=70239 mrpm=380 mNm=150 age=0
+J5 id=5 on=1 v=1 mdeg=61188 mrpm=70 mNm=320 age=1
+J6 id=6 on=1 v=1 mdeg=-511 mrpm=-3770 mNm=60 age=1
+SC2 standbyQ seq=5701 ms=11403 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2378 q=2378 ok=2378 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167918 mrpm=50 mNm=-290 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-50 mNm=140 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-400 age=0
+J4 id=4 on=1 v=1 mdeg=70283 mrpm=470 mNm=-170 age=0
+J5 id=5 on=1 v=1 mdeg=61193 mrpm=0 mNm=570 age=1
+J6 id=6 on=1 v=1 mdeg=-3042 mrpm=-3320 mNm=30 age=0
+SC2 standbyQ seq=5751 ms=11503 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2418 q=2418 ok=2418 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167911 mrpm=0 mNm=-320 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=80 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-460 age=0
+J4 id=4 on=1 v=1 mdeg=70353 mrpm=-280 mNm=130 age=0
+J5 id=5 on=1 v=1 mdeg=61210 mrpm=0 mNm=360 age=1
+J6 id=6 on=1 v=1 mdeg=-5631 mrpm=-4030 mNm=-10 age=0
+SC2 standbyQ seq=5801 ms=11603 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2458 q=2458 ok=2458 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167906 mrpm=0 mNm=-330 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=140 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-380 age=0
+J4 id=4 on=1 v=1 mdeg=70455 mrpm=-160 mNm=130 age=0
+J5 id=5 on=1 v=1 mdeg=61227 mrpm=90 mNm=330 age=1
+J6 id=6 on=1 v=1 mdeg=-7991 mrpm=-5460 mNm=140 age=1
+SC2 standbyQ seq=5851 ms=11703 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2498 q=2498 ok=2498 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167900 mrpm=-140 mNm=-310 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=140 age=1
+J3 id=3 on=1 v=1 mdeg=103600 mrpm=0 mNm=-440 age=0
+J4 id=4 on=1 v=1 mdeg=70501 mrpm=520 mNm=70 age=0
+J5 id=5 on=1 v=1 mdeg=61236 mrpm=0 mNm=470 age=1
+J6 id=6 on=1 v=1 mdeg=-10462 mrpm=-3600 mNm=-20 age=1
+SC2 standbyQ seq=5901 ms=11803 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2538 q=2538 ok=2538 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167894 mrpm=50 mNm=-270 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=0 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-390 age=0
+J4 id=4 on=1 v=1 mdeg=70532 mrpm=470 mNm=170 age=0
+J5 id=5 on=1 v=1 mdeg=61244 mrpm=0 mNm=470 age=1
+J6 id=6 on=1 v=1 mdeg=-13042 mrpm=-2560 mNm=-30 age=1
+SC2 standbyQ seq=5951 ms=11903 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2578 q=2578 ok=2578 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167888 mrpm=20 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-360 age=0
+J4 id=4 on=1 v=1 mdeg=70621 mrpm=-120 mNm=100 age=0
+J5 id=5 on=1 v=1 mdeg=61278 mrpm=70 mNm=470 age=1
+J6 id=6 on=1 v=1 mdeg=-15546 mrpm=-5470 mNm=0 age=1
+SC2 standbyQ seq=6001 ms=12003 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2618 q=2618 ok=2618 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=6051 ms=12103 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2658 q=2658 ok=2658 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167876 mrpm=20 mNm=-220 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=50 mNm=210 age=1
+J3 id=3 on=1 v=1 mdeg=103598 mrpm=-20 mNm=-340 age=0
+J4 id=4 on=1 v=1 mdeg=70763 mrpm=560 mNm=70 age=0
+J5 id=5 on=1 v=1 mdeg=61278 mrpm=70 mNm=450 age=1
+J6 id=6 on=1 v=1 mdeg=-20434 mrpm=-3220 mNm=-60 age=1
+SC2 standbyQ seq=6101 ms=12203 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2698 q=2698 ok=2698 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167869 mrpm=-110 mNm=-290 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103598 mrpm=-110 mNm=-340 age=0
+J4 id=4 on=1 v=1 mdeg=70809 mrpm=340 mNm=90 age=0
+J5 id=5 on=1 v=1 mdeg=61299 mrpm=0 mNm=390 age=1
+J6 id=6 on=1 v=1 mdeg=-23018 mrpm=-3160 mNm=0 age=1
+SC2 standbyQ seq=6151 ms=12303 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2738 q=2738 ok=2738 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167864 mrpm=0 mNm=-340 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-300 age=0
+J4 id=4 on=1 v=1 mdeg=70880 mrpm=-300 mNm=50 age=0
+J5 id=5 on=1 v=1 mdeg=61317 mrpm=0 mNm=430 age=1
+J6 id=6 on=1 v=1 mdeg=-25623 mrpm=-4880 mNm=160 age=1
+SC2 standbyQ seq=6201 ms=12403 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2778 q=2778 ok=2778 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167858 mrpm=110 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=-50 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-420 age=0
+J4 id=4 on=1 v=1 mdeg=70972 mrpm=20 mNm=10 age=0
+J5 id=5 on=1 v=1 mdeg=61334 mrpm=90 mNm=260 age=1
+J6 id=6 on=1 v=1 mdeg=-27931 mrpm=-5110 mNm=-50 age=1
+SC2 standbyQ seq=6251 ms=12503 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2818 q=2818 ok=2818 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167852 mrpm=20 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-400 age=0
+J4 id=4 on=1 v=1 mdeg=71022 mrpm=520 mNm=120 age=0
+J5 id=5 on=1 v=1 mdeg=61343 mrpm=0 mNm=390 age=1
+J6 id=6 on=1 v=1 mdeg=-30452 mrpm=-3310 mNm=-200 age=1
+SC2 standbyQ seq=6301 ms=12603 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2858 q=2858 ok=2858 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167848 mrpm=0 mNm=-320 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=80 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-360 age=0
+J4 id=4 on=1 v=1 mdeg=71057 mrpm=590 mNm=40 age=0
+J5 id=5 on=1 v=1 mdeg=61347 mrpm=0 mNm=390 age=1
+J6 id=6 on=1 v=1 mdeg=-33085 mrpm=-2240 mNm=50 age=1
+SC2 standbyQ seq=6351 ms=12703 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2898 q=2898 ok=2898 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167839 mrpm=-110 mNm=-260 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=210 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-420 age=0
+J4 id=4 on=1 v=1 mdeg=71141 mrpm=-170 mNm=70 age=0
+J5 id=5 on=1 v=1 mdeg=61380 mrpm=80 mNm=410 age=1
+J6 id=6 on=1 v=1 mdeg=-35513 mrpm=-5790 mNm=0 age=1
+SC2 standbyQ seq=6401 ms=12803 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2938 q=2938 ok=2938 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167834 mrpm=-50 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=70 age=1
+J3 id=3 on=1 v=1 mdeg=103600 mrpm=0 mNm=-370 age=0
+J4 id=4 on=1 v=1 mdeg=71223 mrpm=250 mNm=60 age=0
+J5 id=5 on=1 v=1 mdeg=61385 mrpm=60 mNm=390 age=1
+J6 id=6 on=1 v=1 mdeg=-37954 mrpm=-5040 mNm=40 age=1
+SC2 standbyQ seq=6451 ms=12903 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=2978 q=2978 ok=2978 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167827 mrpm=50 mNm=-260 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=0 mNm=210 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-420 age=0
+J4 id=4 on=1 v=1 mdeg=71283 mrpm=500 mNm=40 age=0
+J5 id=5 on=1 v=1 mdeg=61395 mrpm=80 mNm=370 age=1
+J6 id=6 on=1 v=1 mdeg=-40496 mrpm=-3650 mNm=-10 age=1
+SC2 standbyQ seq=6501 ms=13003 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3018 q=3018 ok=3018 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=6551 ms=13103 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3058 q=3058 ok=3058 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167816 mrpm=110 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-390 age=0
+J4 id=4 on=1 v=1 mdeg=71391 mrpm=-460 mNm=100 age=0
+J5 id=5 on=1 v=1 mdeg=61409 mrpm=0 mNm=450 age=0
+J6 id=6 on=1 v=1 mdeg=-45592 mrpm=-4600 mNm=60 age=1
+SC2 standbyQ seq=6601 ms=13203 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3098 q=3098 ok=3098 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167809 mrpm=0 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103600 mrpm=20 mNm=-500 age=0
+J4 id=4 on=1 v=1 mdeg=71497 mrpm=-390 mNm=0 age=0
+J5 id=5 on=1 v=1 mdeg=61440 mrpm=200 mNm=180 age=0
+J6 id=6 on=1 v=1 mdeg=-48002 mrpm=-5990 mNm=20 age=1
+SC2 standbyQ seq=6651 ms=13303 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3138 q=3138 ok=3138 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167801 mrpm=20 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-50 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103600 mrpm=0 mNm=-410 age=0
+J4 id=4 on=1 v=1 mdeg=71554 mrpm=550 mNm=0 age=0
+J5 id=5 on=1 v=1 mdeg=61443 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-50447 mrpm=-3710 mNm=0 age=1
+SC2 standbyQ seq=6701 ms=13403 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3178 q=3178 ok=3178 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167798 mrpm=-20 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=80 mNm=290 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-450 age=0
+J4 id=4 on=1 v=1 mdeg=71583 mrpm=520 mNm=0 age=0
+J5 id=5 on=1 v=1 mdeg=61447 mrpm=0 mNm=320 age=0
+J6 id=6 on=1 v=1 mdeg=-53034 mrpm=-2050 mNm=-50 age=1
+SC2 standbyQ seq=6751 ms=13503 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3218 q=3218 ok=3218 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167791 mrpm=80 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103600 mrpm=50 mNm=-420 age=0
+J4 id=4 on=1 v=1 mdeg=71669 mrpm=-390 mNm=-60 age=0
+J5 id=5 on=1 v=1 mdeg=61479 mrpm=70 mNm=370 age=0
+J6 id=6 on=1 v=1 mdeg=-55568 mrpm=-5360 mNm=-20 age=1
+SC2 standbyQ seq=6801 ms=13603 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3258 q=3258 ok=3258 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167785 mrpm=200 mNm=-270 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=-110 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-400 age=0
+J4 id=4 on=1 v=1 mdeg=71759 mrpm=270 mNm=80 age=0
+J5 id=5 on=1 v=1 mdeg=61484 mrpm=0 mNm=340 age=0
+J6 id=6 on=1 v=1 mdeg=-57986 mrpm=-5800 mNm=20 age=1
+SC2 standbyQ seq=6851 ms=13703 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3298 q=3298 ok=3298 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167779 mrpm=0 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=230 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-80 mNm=-450 age=0
+J4 id=4 on=1 v=1 mdeg=71817 mrpm=700 mNm=-20 age=0
+J5 id=5 on=1 v=1 mdeg=61497 mrpm=0 mNm=250 age=0
+J6 id=6 on=1 v=1 mdeg=-60431 mrpm=-3390 mNm=-190 age=1
+SC2 standbyQ seq=6901 ms=13803 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3338 q=3338 ok=3338 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167774 mrpm=-80 mNm=-270 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=350 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-50 mNm=-360 age=0
+J4 id=4 on=1 v=1 mdeg=71856 mrpm=350 mNm=-150 age=0
+J5 id=5 on=1 v=1 mdeg=61507 mrpm=0 mNm=420 age=0
+J6 id=6 on=1 v=1 mdeg=-63014 mrpm=-2950 mNm=-20 age=1
+SC2 standbyQ seq=6951 ms=13903 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3378 q=3378 ok=3378 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167770 mrpm=0 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=140 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-410 age=0
+J4 id=4 on=1 v=1 mdeg=71922 mrpm=-360 mNm=0 age=0
+J5 id=5 on=1 v=1 mdeg=61520 mrpm=0 mNm=350 age=0
+J6 id=6 on=1 v=1 mdeg=-65623 mrpm=-4590 mNm=120 age=1
+SC2 standbyQ seq=7001 ms=14003 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3418 q=3418 ok=3418 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=7051 ms=14103 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3458 q=3458 ok=3458 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167755 mrpm=-80 mNm=-200 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-350 age=0
+J4 id=4 on=1 v=1 mdeg=72072 mrpm=440 mNm=330 age=0
+J5 id=5 on=1 v=1 mdeg=61556 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-70436 mrpm=-3410 mNm=-190 age=1
+SC2 standbyQ seq=7101 ms=14203 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3498 q=3498 ok=3498 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167750 mrpm=50 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-80 mNm=-480 age=0
+J4 id=4 on=1 v=1 mdeg=72096 mrpm=490 mNm=0 age=0
+J5 id=5 on=1 v=1 mdeg=61559 mrpm=0 mNm=400 age=0
+J6 id=6 on=1 v=1 mdeg=-73085 mrpm=-2240 mNm=50 age=1
+SC2 standbyQ seq=7151 ms=14303 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3538 q=3538 ok=3538 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167742 mrpm=-140 mNm=-270 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=80 mNm=-470 age=0
+J4 id=4 on=1 v=1 mdeg=72187 mrpm=0 mNm=90 age=0
+J5 id=5 on=1 v=1 mdeg=61574 mrpm=50 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-75510 mrpm=-5740 mNm=20 age=1
+SC2 standbyQ seq=7201 ms=14403 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3578 q=3578 ok=3578 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167737 mrpm=-20 mNm=-300 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=-20 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-480 age=0
+J4 id=4 on=1 v=1 mdeg=72264 mrpm=120 mNm=-20 age=0
+J5 id=5 on=1 v=1 mdeg=61592 mrpm=40 mNm=300 age=0
+J6 id=6 on=1 v=1 mdeg=-77957 mrpm=-5050 mNm=-160 age=1
+SC2 standbyQ seq=7251 ms=14503 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3618 q=3618 ok=3618 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167732 mrpm=-110 mNm=-220 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-50 mNm=210 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-510 age=0
+J4 id=4 on=1 v=1 mdeg=72326 mrpm=550 mNm=20 age=0
+J5 id=5 on=1 v=1 mdeg=61599 mrpm=0 mNm=360 age=0
+J6 id=6 on=1 v=1 mdeg=-80508 mrpm=-3550 mNm=-20 age=1
+SC2 standbyQ seq=7301 ms=14603 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3658 q=3658 ok=3658 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167725 mrpm=50 mNm=-270 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=110 mNm=340 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-450 age=0
+J4 id=4 on=1 v=1 mdeg=72367 mrpm=300 mNm=-60 age=0
+J5 id=5 on=1 v=1 mdeg=61608 mrpm=10 mNm=410 age=0
+J6 id=6 on=1 v=1 mdeg=-83000 mrpm=-3360 mNm=-100 age=1
+SC2 standbyQ seq=7351 ms=14703 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3698 q=3698 ok=3698 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167719 mrpm=-20 mNm=-300 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-400 age=0
+J4 id=4 on=1 v=1 mdeg=72438 mrpm=-210 mNm=20 age=0
+J5 id=5 on=1 v=1 mdeg=61627 mrpm=30 mNm=330 age=0
+J6 id=6 on=1 v=1 mdeg=-85570 mrpm=-4180 mNm=-80 age=1
+SC2 standbyQ seq=7401 ms=14803 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3738 q=3738 ok=3738 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167711 mrpm=-20 mNm=-330 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=80 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-470 age=0
+J4 id=4 on=1 v=1 mdeg=72523 mrpm=-100 mNm=0 age=0
+J5 id=5 on=1 v=1 mdeg=61639 mrpm=120 mNm=290 age=0
+J6 id=6 on=1 v=1 mdeg=-87991 mrpm=-5060 mNm=-30 age=1
+SC2 standbyQ seq=7451 ms=14903 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3778 q=3778 ok=3778 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167703 mrpm=-20 mNm=-350 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=0 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-450 age=0
+J4 id=4 on=1 v=1 mdeg=72571 mrpm=360 mNm=230 age=0
+J5 id=5 on=1 v=1 mdeg=61654 mrpm=80 mNm=430 age=0
+J6 id=6 on=1 v=1 mdeg=-90329 mrpm=-3260 mNm=-40 age=1
+SC2 standbyQ seq=7501 ms=15003 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3818 q=3818 ok=3818 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=7551 ms=15103 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3858 q=3858 ok=3858 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167689 mrpm=-110 mNm=-300 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=0 mNm=290 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-760 age=0
+J4 id=4 on=1 v=1 mdeg=72680 mrpm=80 mNm=40 age=0
+J5 id=5 on=1 v=1 mdeg=61672 mrpm=30 mNm=370 age=0
+J6 id=6 on=1 v=1 mdeg=-94729 mrpm=-2040 mNm=130 age=1
+SC2 standbyQ seq=7601 ms=15203 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3898 q=3898 ok=3898 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167686 mrpm=20 mNm=-310 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-50 mNm=-460 age=0
+J4 id=4 on=1 v=1 mdeg=72734 mrpm=120 mNm=150 age=0
+J5 id=5 on=1 v=1 mdeg=61683 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-96578 mrpm=-1830 mNm=-180 age=1
+SC2 standbyQ seq=7651 ms=15303 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3938 q=3938 ok=3938 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167680 mrpm=50 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=140 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-440 age=0
+J4 id=4 on=1 v=1 mdeg=72778 mrpm=230 mNm=60 age=0
+J5 id=5 on=1 v=1 mdeg=61689 mrpm=0 mNm=400 age=0
+J6 id=6 on=1 v=1 mdeg=-98387 mrpm=-2070 mNm=60 age=1
+SC2 standbyQ seq=7701 ms=15403 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=3978 q=3978 ok=3978 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167676 mrpm=-110 mNm=-360 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-50 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-470 age=0
+J4 id=4 on=1 v=1 mdeg=72818 mrpm=0 mNm=60 age=0
+J5 id=5 on=1 v=1 mdeg=61701 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-100010 mrpm=-1710 mNm=-120 age=1
+SC2 standbyQ seq=7751 ms=15503 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=4018 q=4018 ok=4018 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167673 mrpm=-50 mNm=-330 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-50 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-460 age=0
+J4 id=4 on=1 v=1 mdeg=72868 mrpm=90 mNm=80 age=0
+J5 id=5 on=1 v=1 mdeg=61708 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-101507 mrpm=-3330 mNm=-160 age=1
+SC2 standbyQ seq=7801 ms=15603 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=4058 q=4058 ok=4058 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167667 mrpm=0 mNm=-10 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-490 age=0
+J4 id=4 on=1 v=1 mdeg=72893 mrpm=100 mNm=100 age=0
+J5 id=5 on=1 v=1 mdeg=61717 mrpm=0 mNm=410 age=0
+J6 id=6 on=1 v=1 mdeg=-102784 mrpm=-1620 mNm=-40 age=1
+SC2 standbyQ seq=7851 ms=15703 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=4098 q=4098 ok=4098 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167665 mrpm=20 mNm=-290 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=80 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-370 age=0
+J4 id=4 on=1 v=1 mdeg=72926 mrpm=80 mNm=90 age=0
+J5 id=5 on=1 v=1 mdeg=61722 mrpm=0 mNm=430 age=0
+J6 id=6 on=1 v=1 mdeg=-103950 mrpm=-1670 mNm=-60 age=1
+SC2 standbyQ seq=7901 ms=15803 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=4138 q=4138 ok=4138 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167663 mrpm=-50 mNm=-240 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=-20 mNm=90 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-540 age=0
+J4 id=4 on=1 v=1 mdeg=72954 mrpm=30 mNm=140 age=0
+J5 id=5 on=1 v=1 mdeg=61726 mrpm=10 mNm=430 age=0
+J6 id=6 on=1 v=1 mdeg=-105018 mrpm=-2220 mNm=-20 age=1
+SC2 standbyQ seq=7951 ms=15903 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=4178 q=4178 ok=4178 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167660 mrpm=-50 mNm=-330 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-530 age=0
+J4 id=4 on=1 v=1 mdeg=72977 mrpm=150 mNm=140 age=0
+J5 id=5 on=1 v=1 mdeg=61730 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-105865 mrpm=-1280 mNm=10 age=1
+SC2 standbyQ seq=8001 ms=16003 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=4218 q=4218 ok=4218 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=8051 ms=16103 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=4258 q=4258 ok=4258 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167657 mrpm=-80 mNm=-320 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=110 mNm=-470 age=0
+J4 id=4 on=1 v=1 mdeg=73010 mrpm=0 mNm=170 age=0
+J5 id=5 on=1 v=1 mdeg=61739 mrpm=0 mNm=410 age=0
+J6 id=6 on=1 v=1 mdeg=-107172 mrpm=-750 mNm=-20 age=1
+SC2 standbyQ seq=8101 ms=16203 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=4298 q=4298 ok=4298 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167655 mrpm=110 mNm=-220 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=-170 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-470 age=0
+J4 id=4 on=1 v=1 mdeg=73024 mrpm=0 mNm=100 age=0
+J5 id=5 on=1 v=1 mdeg=61741 mrpm=10 mNm=410 age=0
+J6 id=6 on=1 v=1 mdeg=-107574 mrpm=-590 mNm=-60 age=1
+SC2 standbyQ seq=8151 ms=16303 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=4338 q=4338 ok=4338 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167654 mrpm=-20 mNm=-220 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=90 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-480 age=0
+J4 id=4 on=1 v=1 mdeg=73030 mrpm=0 mNm=60 age=0
+J5 id=5 on=1 v=1 mdeg=61743 mrpm=0 mNm=410 age=0
+J6 id=6 on=1 v=1 mdeg=-107869 mrpm=-310 mNm=-100 age=1
+SC2 standbyQ seq=8201 ms=16403 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=4378 q=4378 ok=4378 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-360 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=150 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-480 age=0
+J4 id=4 on=1 v=1 mdeg=73033 mrpm=0 mNm=140 age=0
+J5 id=5 on=1 v=1 mdeg=61744 mrpm=0 mNm=360 age=0
+J6 id=6 on=1 v=1 mdeg=-107994 mrpm=-90 mNm=-50 age=1
+SC2 standbyQ seq=8251 ms=16503 mode=STBY_J1456 on=3F valid=3F set=3F bad=00 hold=3F axes=39 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-310 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=150 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-460 age=0
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=100 age=0
+J5 id=5 on=1 v=1 mdeg=61745 mrpm=10 mNm=410 age=0
+J6 id=6 on=1 v=1 mdeg=-108002 mrpm=0 mNm=-130 age=1
+SC2 standbyQ seq=8301 ms=16603 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167652 mrpm=20 mNm=-220 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=-50 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-110 mNm=-310 age=0
+J4 id=4 on=1 v=1 mdeg=73040 mrpm=0 mNm=150 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=400 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=8351 ms=16703 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167652 mrpm=-20 mNm=-330 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-530 age=0
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=90 age=0
+J5 id=5 on=1 v=1 mdeg=61747 mrpm=0 mNm=400 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-40 age=1
+SC2 standbyQ seq=8401 ms=16803 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167652 mrpm=20 mNm=-330 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=210 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-490 age=0
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=140 age=0
+J5 id=5 on=1 v=1 mdeg=61747 mrpm=10 mNm=400 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-30 age=1
+SC2 standbyQ seq=8451 ms=16903 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=80 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-460 age=0
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=150 age=0
+J5 id=5 on=1 v=1 mdeg=61747 mrpm=0 mNm=370 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=70 age=1
+SC2 standbyQ seq=8501 ms=17003 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=8551 ms=17103 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-260 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=-80 mNm=260 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-580 age=0
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=80 age=0
+J5 id=5 on=1 v=1 mdeg=61748 mrpm=0 mNm=360 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-40 age=1
+SC2 standbyQ seq=8601 ms=17203 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-240 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-50 mNm=-450 age=0
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=140 age=0
+J5 id=5 on=1 v=1 mdeg=61748 mrpm=0 mNm=420 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=8651 ms=17303 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-290 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-450 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=150 age=0
+J5 id=5 on=1 v=1 mdeg=61748 mrpm=0 mNm=340 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-40 age=1
+SC2 standbyQ seq=8701 ms=17403 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=270 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-50 mNm=-490 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=150 age=0
+J5 id=5 on=1 v=1 mdeg=61747 mrpm=0 mNm=350 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=8751 ms=17503 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-290 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=10 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-480 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=130 age=0
+J5 id=5 on=1 v=1 mdeg=61747 mrpm=0 mNm=310 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=8801 ms=17603 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167654 mrpm=20 mNm=-310 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-80 mNm=120 age=1
+J3 id=3 on=1 v=1 mdeg=103598 mrpm=-170 mNm=-460 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=120 age=0
+J5 id=5 on=1 v=1 mdeg=61747 mrpm=-10 mNm=400 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=8851 ms=17703 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-140 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=240 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-450 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=90 age=0
+J5 id=5 on=1 v=1 mdeg=61747 mrpm=0 mNm=390 age=0
+J6 id=6 on=1 v=1 mdeg=-108002 mrpm=0 mNm=-40 age=1
+SC2 standbyQ seq=8901 ms=17803 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-330 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=80 mNm=-440 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=110 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=390 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-190 age=1
+SC2 standbyQ seq=8951 ms=17903 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-290 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=20 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-470 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=140 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=350 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=30 mNm=-60 age=1
+SC2 standbyQ seq=9001 ms=18003 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=9051 ms=18103 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=50 mNm=-190 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=220 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-400 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=100 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=350 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=9101 ms=18203 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-270 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=220 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-380 age=0
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=120 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=9151 ms=18303 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=50 mNm=-290 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-470 age=0
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=130 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=350 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=9201 ms=18403 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167654 mrpm=80 mNm=-260 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103600 mrpm=20 mNm=-470 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=140 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=390 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=9251 ms=18503 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=80 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-470 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=120 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=310 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=60 age=1
+SC2 standbyQ seq=9301 ms=18603 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-290 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=90 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-470 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=130 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=350 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=9351 ms=18703 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-160 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=210 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-420 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=140 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=390 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=9401 ms=18803 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-470 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=140 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=350 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-40 age=1
+SC2 standbyQ seq=9451 ms=18903 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=50 mNm=150 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=90 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-450 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=140 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=350 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=190 age=1
+SC2 standbyQ seq=9501 ms=19003 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=9551 ms=19103 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-230 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=-110 mNm=210 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-110 mNm=-480 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=60 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=330 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-10 age=1
+SC2 standbyQ seq=9601 ms=19203 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-170 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=210 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-420 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=90 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=370 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-130 age=1
+SC2 standbyQ seq=9651 ms=19303 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-270 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-400 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=20 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=9701 ms=19403 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=50 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=250 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-460 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=140 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=360 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-40 age=1
+SC2 standbyQ seq=9751 ms=19503 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-190 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103598 mrpm=-50 mNm=-400 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=100 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=390 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-150 age=1
+SC2 standbyQ seq=9801 ms=19603 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-130 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-450 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=130 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=350 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-40 age=1
+SC2 standbyQ seq=9851 ms=19703 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-50 mNm=-160 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-80 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-450 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=50 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=340 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-70 age=1
+SC2 standbyQ seq=9901 ms=19803 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-290 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=20 mNm=150 age=1
+J3 id=3 on=1 v=1 mdeg=103598 mrpm=-50 mNm=-410 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=80 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-40 age=1
+SC2 standbyQ seq=9951 ms=19903 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-260 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=140 mNm=150 age=1
+J3 id=3 on=1 v=1 mdeg=103598 mrpm=-50 mNm=-400 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=110 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=330 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=10001 ms=20003 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=10051 ms=20103 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-420 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=130 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=340 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-120 age=1
+SC2 standbyQ seq=10101 ms=20203 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-240 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103598 mrpm=-20 mNm=-420 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=140 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-30 age=1
+SC2 standbyQ seq=10151 ms=20303 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-230 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=-50 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103598 mrpm=-20 mNm=-380 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=50 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=370 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-30 age=1
+SC2 standbyQ seq=10201 ms=20403 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-300 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=260 age=1
+J3 id=3 on=1 v=1 mdeg=103598 mrpm=-110 mNm=-490 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=120 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-190 age=1
+SC2 standbyQ seq=10251 ms=20503 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103598 mrpm=-50 mNm=-470 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=120 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=420 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=10301 ms=20603 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-50 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=220 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-80 mNm=-370 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=180 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=360 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-140 age=1
+SC2 standbyQ seq=10351 ms=20703 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-370 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=110 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=360 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=10401 ms=20803 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-170 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-380 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=120 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=340 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=10451 ms=20903 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-260 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=100 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=360 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=-220 age=1
+SC2 standbyQ seq=10501 ms=21003 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=10551 ms=21103 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-90 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-370 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=160 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=330 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-30 age=1
+SC2 standbyQ seq=10601 ms=21203 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-240 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=210 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-330 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=130 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=370 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-80 age=1
+SC2 standbyQ seq=10651 ms=21303 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-140 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-80 mNm=230 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-420 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=130 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=330 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-30 age=1
+SC2 standbyQ seq=10701 ms=21403 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-240 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-390 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=110 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=290 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=-140 age=1
+SC2 standbyQ seq=10751 ms=21503 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-160 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=140 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-380 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=100 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=340 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=-100 age=1
+SC2 standbyQ seq=10801 ms=21603 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-50 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-180 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=130 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=360 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-140 age=1
+SC2 standbyQ seq=10851 ms=21703 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=80 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=110 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103600 mrpm=50 mNm=-380 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=160 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=400 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-110 age=1
+SC2 standbyQ seq=10901 ms=21803 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-230 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=-110 mNm=210 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-360 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=80 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=340 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-120 age=1
+SC2 standbyQ seq=10951 ms=21903 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-170 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-360 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=20 mNm=130 age=0
+J5 id=5 on=1 v=1 mdeg=61745 mrpm=0 mNm=360 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-210 age=1
+SC2 standbyQ seq=11001 ms=22003 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=11051 ms=22103 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-50 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=60 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-490 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=120 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-70 age=1
+SC2 standbyQ seq=11101 ms=22203 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-430 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-350 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=-10 mNm=140 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=370 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=40 age=1
+SC2 standbyQ seq=11151 ms=22303 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-80 mNm=-210 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=0 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-340 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=160 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=320 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=10 mNm=-60 age=1
+SC2 standbyQ seq=11201 ms=22403 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=110 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-400 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=110 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=400 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-40 age=1
+SC2 standbyQ seq=11251 ms=22503 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-120 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-340 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=80 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=330 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=-40 age=1
+SC2 standbyQ seq=11301 ms=22603 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=150 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-50 mNm=-370 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=110 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=360 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=11351 ms=22703 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=80 mNm=-290 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-340 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=40 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=340 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=11401 ms=22803 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-170 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=80 mNm=140 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-400 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=100 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=340 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=11451 ms=22903 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-50 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-50 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=80 mNm=-260 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=140 age=0
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-30 age=1
+SC2 standbyQ seq=11501 ms=23003 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=11551 ms=23103 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=80 mNm=-150 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-360 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=50 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=330 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-140 age=1
+SC2 standbyQ seq=11601 ms=23203 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-50 mNm=-150 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-390 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=80 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=400 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=20 age=1
+SC2 standbyQ seq=11651 ms=23303 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-170 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=210 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-340 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=110 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=11701 ms=23403 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=230 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-50 mNm=-390 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=90 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=340 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=11751 ms=23503 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=210 age=1
+J3 id=3 on=1 v=1 mdeg=103600 mrpm=50 mNm=-370 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=160 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=310 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-40 age=1
+SC2 standbyQ seq=11801 ms=23603 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-260 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=0 mNm=20 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-400 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=90 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=390 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=11851 ms=23703 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-180 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103600 mrpm=50 mNm=-350 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=110 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=360 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-40 age=1
+SC2 standbyQ seq=11901 ms=23803 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-260 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-50 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103600 mrpm=50 mNm=-490 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=100 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=11951 ms=23903 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=140 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-330 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=90 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-40 age=1
+SC2 standbyQ seq=12001 ms=24003 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=12051 ms=24103 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=50 mNm=-180 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-80 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-340 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=140 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=340 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=-30 age=1
+SC2 standbyQ seq=12101 ms=24203 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-230 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=50 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-360 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=120 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=360 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=12151 ms=24303 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-230 age=0
+J2 id=2 on=1 v=1 mdeg=159331 mrpm=-50 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-370 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=150 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=360 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=12201 ms=24403 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-190 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-50 mNm=140 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-110 mNm=-420 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=130 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-100 age=1
+SC2 standbyQ seq=12251 ms=24503 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-50 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-400 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=90 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=340 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=12301 ms=24603 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-230 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103600 mrpm=20 mNm=-420 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=110 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-100 age=1
+SC2 standbyQ seq=12351 ms=24703 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-170 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-50 mNm=200 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-380 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=140 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=400 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-30 age=1
+SC2 standbyQ seq=12401 ms=24803 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-50 mNm=-260 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-50 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-460 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=70 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=340 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=12451 ms=24903 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-150 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-510 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=90 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=350 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=-30 age=1
+SC2 standbyQ seq=12501 ms=25003 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=12551 ms=25103 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-50 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=120 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-500 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=10 mNm=150 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=400 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-30 age=1
+SC2 standbyQ seq=12601 ms=25203 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-270 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-420 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=150 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=310 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=12651 ms=25303 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-230 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-390 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=100 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=12701 ms=25403 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=50 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-80 mNm=150 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-450 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=110 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=370 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-40 age=1
+SC2 standbyQ seq=12751 ms=25503 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=50 mNm=-580 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=0 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=20 mNm=-360 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=110 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=340 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=12801 ms=25603 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-170 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=20 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-500 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=0 mNm=80 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=380 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-60 age=1
+SC2 standbyQ seq=12851 ms=25703 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=20 mNm=150 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-20 mNm=-470 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=150 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=400 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=-30 age=1
+SC2 standbyQ seq=12901 ms=25803 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=0 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159333 mrpm=110 mNm=180 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=80 mNm=-390 age=1
+J4 id=4 on=1 v=1 mdeg=73037 mrpm=20 mNm=150 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=320 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=12951 ms=25903 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=20 mNm=-280 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=0 mNm=-430 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=90 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=390 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=160 age=1
+SC2 standbyQ seq=13001 ms=26003 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J6_RANGE state=1 phase=6 noecho=6 key=38005 tries=0 err=0 values_ok=1 cfg=1/-179000/179000 run=0/-180000/180000 use=1/-179000/179000 target_mdeg=-108000
+CAN_HW arb=2 terr=0 cancel=0 first_id=0 tsr=00000000 esr=00000000
+SC2 standbyQ seq=13051 ms=26103 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-50 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103600 mrpm=20 mNm=-450 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=130 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=350 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-50 age=1
+SC2 standbyQ seq=13101 ms=26203 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-50 mNm=-320 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=160 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-80 mNm=-450 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=110 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=410 age=0
+J6 id=6 on=1 v=1 mdeg=-108000 mrpm=0 mNm=-30 age=1
+SC2 standbyQ seq=13151 ms=26303 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-300 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=50 mNm=190 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-50 mNm=-440 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=140 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=350 age=0
+J6 id=6 on=1 v=1 mdeg=-107999 mrpm=0 mNm=-210 age=1
+SC2 standbyQ seq=13201 ms=26403 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167653 mrpm=-20 mNm=-270 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-50 mNm=20 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=-50 mNm=-460 age=1
+J4 id=4 on=1 v=1 mdeg=73039 mrpm=0 mNm=140 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=410 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-200 age=1
+SC2 standbyQ seq=13251 ms=26503 mode=STBY_HOLD on=3F valid=3F set=3F bad=00 hold=3F axes=00 cmd=0/0 miss=0 bo=0
+CAN req=4394 q=4394 ok=4394 fail=0 busy=0 err=0 pend=0 drop=0 uart_err=0
+J1 id=1 on=1 v=1 mdeg=167654 mrpm=20 mNm=-250 age=0
+J2 id=2 on=1 v=1 mdeg=159332 mrpm=-20 mNm=170 age=1
+J3 id=3 on=1 v=1 mdeg=103599 mrpm=50 mNm=-440 age=1
+J4 id=4 on=1 v=1 mdeg=73038 mrpm=0 mNm=90 age=1
+J5 id=5 on=1 v=1 mdeg=61746 mrpm=0 mNm=370 age=0
+J6 id=6 on=1 v=1 mdeg=-108001 mrpm=0 mNm=-40 age=1

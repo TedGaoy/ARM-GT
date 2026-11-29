@@ -1,0 +1,35 @@
+{
+  "source_package": "C:/Users/gmy20/Downloads/urdf1/urdf1/ROS1/zongzhuang_1",
+  "urdf_sha256": "268ed139710d97e143ad0259e243c3438491ede043d763f693cc5710e19cc286",
+  "use": "Original user-provided geometry for this arm; no Breeze model or motor parameters copied.",
+  "meshes": {
+    "base_link.STL": {
+      "bytes": 8179884,
+      "sha256": "cdb1e652222c79dbe40b24ff4b74a02669dd36c34fb53ae1dd339f853a28c07c"
+    },
+    "link_1.STL": {
+      "bytes": 5876484,
+      "sha256": "44f4e10790285bfa1c8dda7b1f874a36aec3ff79de5f0962f06172d8aa5fd510"
+    },
+    "link_2.STL": {
+      "bytes": 5377784,
+      "sha256": "ddeae3282402bcd8e1c16f9687ebcaa2efd540a0defc4f4c35d120ddf9738348"
+    },
+    "link_3.STL": {
+      "bytes": 5117984,
+      "sha256": "609b29ff948c8c8b15c2a62047f7f0154ce5b972eadb72d6468ccd4f1daf691f"
+    },
+    "link_4.STL": {
+      "bytes": 4962384,
+      "sha256": "29015014836ae561f43efc33bb31a5b4acb85d50fc94faf655e4d001b0a1c5c6"
+    },
+    "link_5.STL": {
+      "bytes": 5002184,
+      "sha256": "80e145e6f776f6568c0ecbc8d6abd05d1e014c2248fbefde521c5beed1db5306"
+    },
+    "link_6.STL": {
+      "bytes": 579284,
+      "sha256": "6699a8ce2f278b4428ffbac18f75f80ed0f021682c5ff464770e9b51281e43db"
+    }
+  }
+}

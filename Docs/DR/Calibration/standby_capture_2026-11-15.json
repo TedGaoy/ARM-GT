@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "kind": "standby",
+  "unit": "deg",
+  "coordinate_frame": "dr_motor_native_absolute_angle",
+  "capture_motion_enabled": false,
+  "approved_for_motion": false,
+  "model_alignment_confirmed": false,
+  "urdf_sha256": "268ed139710d97e143ad0259e243c3438491ede043d763f693cc5710e19cc286",
+  "complete_samples": 42,
+  "first_device_ms": 9204,
+  "last_device_ms": 13304,
+  "max_sample_gap_ms": 100,
+  "j6_return_policy": "nearest_equivalent_once",
+  "joints": [
+    {
+      "can_id": 1,
+      "native_angle_deg": 167.653,
+      "min_deg": 167.652,
+      "max_deg": 167.653,
+      "spread_deg": 0.001,
+      "max_abs_speed_rpm": 0.05,
+      "max_feedback_age_ms": 2
+    },
+    {
+      "can_id": 2,
+      "native_angle_deg": 159.332,
+      "min_deg": 159.332,
+      "max_deg": 159.333,
+      "spread_deg": 0.001,
+      "max_abs_speed_rpm": 0.17,
+      "max_feedback_age_ms": 0
+    },
+    {
+      "can_id": 3,
+      "native_angle_deg": 103.599,
+      "min_deg": 103.599,
+      "max_deg": 103.6,
+      "spread_deg": 0.001,
+      "max_abs_speed_rpm": 0.11,
+      "max_feedback_age_ms": 1
+    },
+    {
+      "can_id": 4,
+      "native_angle_deg": 73.038,
+      "min_deg": 73.034,
+      "max_deg": 73.044,
+      "spread_deg": 0.01,
+      "max_abs_speed_rpm": 0.01,
+      "max_feedback_age_ms": 0
+    },
+    {
+      "can_id": 5,
+      "native_angle_deg": 61.746,
+      "min_deg": 61.745,
+      "max_deg": 61.746,
+      "spread_deg": 0.001,
+      "max_abs_speed_rpm": 0.0,
+      "max_feedback_age_ms": 1
+    },
+    {
+      "can_id": 6,
+      "native_angle_deg": -104.658,
+      "min_deg": -104.66,
+      "max_deg": -104.653,
+      "spread_deg": 0.007,
+      "max_abs_speed_rpm": 0.05,
+      "max_feedback_age_ms": 1
+    }
+  ],
+  "capture_date": "2026-11-15",
+  "source_log": "Docs/DR/Calibration/standby_feedback_2026-11-15.log",
+  "source_log_sha256": "ca60018ac7107db44be19e4232453ff4f3e6872d51f82f72fffff8a3f5becc33",
+  "first_snapshot_seq": 4601,
+  "last_snapshot_seq": 6651,
+  "note": "User provided this log in response to the request to place the arm at the desired standby pose. Complete snapshots only."
+}
