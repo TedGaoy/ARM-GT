@@ -1,2 +1,39 @@
+# CMake build output (keep source, toolchain files and vendor libraries).
 /build/
-/Logs/Serial/
+/cmake-build*/
+/CMakeUserPresets.json
+
+# Machine-specific IDE settings and caches.
+/.idea/
+/.vscode/
+/.vs/
+*.user
+*.suo
+
+# Python environments and caches.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Live captures, recorded demonstrations and generated distribution archives.
+# Curated calibration evidence under Docs/ remains versioned.
+/Logs/
+/Trajectories/
+
+# Local nested checkout of the publishing destination.
+/ARM-GT/
+
+# Local credentials, OS metadata and editor scratch files.
+.env
+.env.*
+!.env.example
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.swo
+*~
